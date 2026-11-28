@@ -1,0 +1,13 @@
+import sys
+sys.path.insert(0,'FAC_CHECK/scripts/run_20261128')
+import reader as r
+file='sources/english/components/044_II_3_46_affine_cohomology.tex'
+from pathlib import Path
+file=str(next((r.ROOT/'sources/english/components').glob('044*')).relative_to(r.ROOT))
+r.change(dict(file=file,layer='English',printed_page='238',line='Paragraph after the short exact sheaf sequence',statement='FAC-II-3-46',old='\\to0.\n\\]\nThe sequence of complexes',new='\\to0.\n\\]\n\nThe sequence of complexes',evidence='corrects the earlier run: the scan starts an indented paragraph at La suite de complexes after the short exact sequence. The two French repairs 897/898 already restore this break; the English still omitted it.',kind='structure',confidence='high; second reading pending'))
+r.change(dict(file=file,layer='English',printed_page='238',line='Continuation after the comma-ended long exact sequence',statement='FAC-II-3-46',old='\\]\nFor $q>0$,',new='\\]\nand for $q>0$,',evidence='corrects the earlier run: the displayed sequence ends with a comma and the scan continues et comme. Earlier row 2682 restored the comma without its continuing conjunction. Restore and with lowercase continuation; the mathematical sentence is unchanged.',kind='structure',confidence='high; second reading pending'))
+ids=list(range(851,901))+list(range(2063,2073))+list(range(2074,2079))+list(range(2660,2683))+[2986,2987]
+r.review(dict(page=238,rows=[i for i in ids if i not in [2063,2064,2076]],verdict='confirmed',reason='All three layers, all rows, and enlarged gluing/mapping/cohomology details inspected. French layers coincide. The primes on both s_i/s_j, n+m exponent, centered product dots (and absent dot before final s_0), Gothic A/B/C/J/R/F, alpha/beta labels on short arrows, q+1 and all centered multiple-index dots agree. Module of finite type names the same stalk module with the same finite generating family, preserving its identity and scalar multiplication. The English missing paragraph and conjunction were restored with explicit rows.'))
+r.review(dict(page=238,rows=[2063,2064,2076],verdict='amended',reason='These intermediate inline conversions placed prose domain/degree qualifiers inside math mode with added spacing. Their repairs 2660, 2661 and 2675 restore the qualifiers to prose and match the scan.'))
+r.done(dict(page=238,findings='Confirmed the gluing continuation, both corollaries and the start of affine acyclicity in all layers. No French-layer difference. Enlargements confirm primes, exponents and labelled short arrows. English missing paragraph and continuing conjunction repaired; three earlier intermediate formula/prose joins amended by the recorded later repairs.',reviewed_rows=ids))
+r.render(239)

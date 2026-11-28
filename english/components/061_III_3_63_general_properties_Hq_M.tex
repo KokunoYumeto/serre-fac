@@ -31,11 +31,11 @@ then say that $M$ has \emph{dimension} $\leq s$ (where $s$ is an integer
 $\geq0$) if there is an exact sequence
 \phantomsection\label{fac:III:3:no:63:def:dimension}
 \[
-0\longrightarrow L^s\longrightarrow L^{s-1}\longrightarrow\cdots
-\longrightarrow L^0\longrightarrow M\longrightarrow0,
+0\to L^s\to L^{s-1}\to\cdots
+\to L^0\to M\to0,
 \]
 in which the $L^i$ are graded free $S$-modules of finite type. By
-Hilbert's syzygy theorem (see [6], Chapter VIII, Theorem 6.5), this
+Hilbert's syzygy theorem (cf. [6], Chapter VIII, Theorem 6.5), this
 dimension is always $\leq r+1$.
 
 We prove \hyperref[fac:III:3:no:63:prop:3]{the proposition} by induction
@@ -50,9 +50,10 @@ graded $S$-module $N$ has dimension $\leq s-1$, and there is an exact
 sequence
 \phantomsection\label{fac:III:3:no:63:formula:short-exact}
 \[
-0\longrightarrow N\longrightarrow L^0\longrightarrow M
-\longrightarrow0.
+0\to N\to L^0\to M
+\to0.
 \]
+
 By the induction hypothesis,
 \hyperref[fac:III:3:no:63:prop:3]{the proposition} holds for $N$ and $L^0$.
 Applying the five lemma ([7], Chapter I, Lemma 4.3) to the commutative
@@ -74,7 +75,7 @@ finite-dimensional over $K$.
 On the other hand, the exact sequence
 \phantomsection\label{fac:III:3:no:63:formula:cohomology-segment}
 \[
-H^q(L^0(n))\longrightarrow H^q(M(n))\longrightarrow H^{q+1}(N(n))
+H^q(L^0(n))\to H^q(M(n))\to H^{q+1}(N(n))
 \]
 shows that $H^q(M(n))=0$ for
 $n\geq\operatorname{Sup}(n(L^0),n(N))$. Finally, consider the
@@ -82,15 +83,14 @@ commutative diagram
 \phantomsection\label{fac:III:3:no:63:diagram:alpha}
 \[
 \begin{tikzcd}
-0 \arrow[r] \arrow[d] & N_n \arrow[r] \arrow[d,"\alpha"]
-  & L_n^0 \arrow[r] \arrow[d,"\alpha"]
-  & M_n \arrow[r] \arrow[d,"\alpha"] & 0 \arrow[d] \\
+0 \arrow[r] \arrow[d] & N_n \arrow[r] \arrow[d,"\alpha"']
+  & L_n^0 \arrow[r] \arrow[d,"\alpha"']
+  & M_n \arrow[r] \arrow[d,"\alpha"'] & 0 \arrow[d] \\
 0 \arrow[r] & H^0(N(n)) \arrow[r] & H^0(L^0(n)) \arrow[r]
   & H^0(M(n)) \arrow[r] & H^1(N(n));
 \end{tikzcd}
 \]
-The printed upper middle term is $L_n$, with its superscript $0$
-omitted. For $n\geq n(N)$ we have $H^1(N(n))=0$; it follows that
+for $n\geq n(N)$ we have $H^1(N(n))=0$; it follows that
 $\alpha:M_n\to H^0(M(n))$ is bijective for
 $n\geq\operatorname{Sup}(n(L^0),n(N))$, which completes the proof of
 \hyperref[fac:III:3:no:63:prop:3]{the proposition}.

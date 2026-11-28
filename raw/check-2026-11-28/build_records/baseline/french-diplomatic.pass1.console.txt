@@ -1,0 +1,270 @@
+This is pdfTeX, Version 3.141592653-2.6-1.40.26 (TeX Live 2025/dev/Debian) (preloaded format=pdflatex)
+ restricted \write18 enabled.
+entering extended mode
+(./fac.tex
+LaTeX2e <2024-11-01> patch level 2
+L3 programming layer <2025-01-18>
+(<local>
+Document Class: article 2024/06/29 v1.4n Standard LaTeX document class
+(<local>)) (<local>) (<local>) (<local> (<local>) (<local>/tex/generic/fac-deps/french.ldf)) (<local>) (<local>) (<local>
+For additional information on amsmath, use the `?' option.
+(<local> (<local>)) (<local>) (<local>)) (<local> (<local>)) (<local>) (<local> (<local>) (<local>) (<local>)) (<local> (<local> (<local> (<local>)
+(<local>) (<local> (<local>))) (<local> (<local> (<local> (<local>) (<local>) (<local>))) (<local> (<local> (<local> (<local>)) (<local>)
+(<local> (<local>))) (<local>) (<local>)) (<local> (<local>) (<local>)) (<local> (<local> (<local>) (<local>) (<local>) (<local>)
+(<local>) (<local>) (<local>) (<local>) (<local>) (<local>) (<local>) (<local>) (<local>)) (<local>) (<local>)
+(<local>) (<local>) (<local>) (<local>) (<local>) (<local>) (<local>) (<local>) (<local>) (<local>) (<local>)
+(<local>) (<local>) (<local>) (<local>) (<local>))) (<local>) (<local>) (<local>) (<local>)) (<local> (<local> (<local>))
+(<local> (<local>)) (<local>)) (<local> (<local>) (<local>) (<local>))) (<local> (<local>) (<local>) (<local>)) (<local>
+(<local> (<local>))) (<local>) (<local>/tex/generic/fac-deps/ulem.sty) (<local>) (<local> (<local> (<local> (<local>))) (<local>) (<local> (<local>) (<local>)) (<local>) (<local>))
+(<local>) (<local>/compiled/french-diplomatic/fac.aux) (<local>
+[Loading MPS to PDF converter (version 2006.09.02).]
+) (<local> (<local>))
+*geometry* driver: auto-detecting
+*geometry* detected driver: pdftex
+(./fac_body.tex (<local>) (<local>) (<local>) (<local>)
+[1{<local>/fonts/map/pdftex/fac-runtime/pdftex.map}]
+[2]
+[3]
+[4]
+[5]
+[6]
+[7]
+[8]
+[9]
+[10]
+[11]
+[12]
+[13]
+Underfull \hbox (badness 2644) in paragraph at lines 651--653
+\T1/cmr/m/n/10.95 o^^f9 $\OML/cmm/m/it/10.95 ^^Z[]$ \T1/cmr/m/n/10.95 d^^e9-signe l'ho-mo-mor-phisme de res-tric-tion d^^e9-fini par l'in-clu-sion de $\OML/cmm/m/it/10.95 U[]$ \T1/cmr/m/n/10.95 dans
+
+[14]
+[15]
+[16]
+[17]
+[18]
+[19]
+[20]
+[21]
+[22]
+[23]
+[24]
+[25]
+[26]
+[27]
+[28]
+[29]
+[30]
+[31]
+[32]
+[33]
+[34]
+[35]
+[36]
+[37]
+[38]
+[39]
+[40]
+[41]
+[42]
+[43]
+[44]
+[45]
+[46]
+[47]
+[48]
+Underfull \hbox (badness 1052) in paragraph at lines 2490--2491
+[]\T1/cmr/m/n/10.95 Les fonc-teurs d^^e9-ri-v^^e9s (cf. [6], Chap. V) du fonc-teur $[][]\OT1/cmr/m/n/10.95 (\OML/cmm/m/it/10.95 M; N\OT1/cmr/m/n/10.95 )$ \T1/cmr/m/n/10.95 sont les fonc-teurs
+
+[49]
+[50]
+[51]
+[52]
+[53]
+[54]
+[55]
+[56]
+[57]
+[58]
+[59]
+Underfull \hbox (badness 4673) in paragraph at lines 3231--3232
+[]\T1/cmr/m/n/10.95 En ap-pli-quant l'hy-po-th^^e8se de r^^e9-cur-rence ^^e0 cha-cune de ces suites, on voit que
+
+[60]
+[61]
+[62])
+[63] (<local>/compiled/french-diplomatic/fac.aux)
+kpathsea: Running mktexpk --mfmode / --bdpi 600 --mag 1+0/600 --dpi 600 ecti0800
+mktexpk: Running mf-nowin -progname=mf \mode:=ljfour; mag:=1+0/600; nonstopmode; input ecti0800
+This is METAFONT, Version 2.71828182 (TeX Live 2025/dev/Debian) (preloaded base=mf)
+
+(<local> (<local>) (<local> (<local>
+ Ok (<local>
+ Ok) (<local>
+ Ok) (<local>
+ Ok [158] [160] [161] [162] [163] [164] [165] [166] [167] [168] [169] [170] [171] [172] [173] [174] [175] [176] [177] [178] [179] [180] [181] [182] [183] [184] [185] [186] [187] [188]) (<local>
+ Ok [224] [225] [226] [227] [228] [229] [230] [231] [232] [233] [234] [235] [236] [237] [238] [239] [240] [241] [242] [243] [244] [245] [246] [247] [248] [249] [250] [251] [252] [253] [254] [255]) (<local>
+ Ok [192] [193] [194] [195] [196] [197] [198] [199] [200] [201] [202] [203] [204] [205] [206] [207] [208] [209] [210] [211] [212] [213] [214] [215] [216] [217] [218] [219] [220] [221] [222] [223]) (<local>
+ Ok [128] [129] [130] [131] [132] [133] [134] [135] [136] [137] [138] [139] [140] [141] [142] [143] [144] [145] [146] [147] [148] [149] [150] [151] [152] [153] [154] [155] [156] [157]) (<local>
+ Ok [94] [126] [23] [40] [41] [60] [124] [62] [91] [93] [92] [123] [125] [95] [127] [32]) (<local>
+ Ok [14] [15] [19] [20] [13] [18] [33] [39] [42] [43] [44] [46] [47] [58] [59] [61] [96] [189] [17] [45] [16] [21] [22]) (<local>
+ Ok [0] [1] [2] [3] [4] [5] [6] [7] [8] [9] [10] [11] [12]) (<local>
+ Ok [24] [34] [35] [36] [37] [64] [191] [159]) (<local>
+ Ok [25] [26] [27] [28] [29] [30] [31]) (<local>
+ Ok [38] [63] [190]) (<local>
+ Ok [65] [66] [67] [68] [69] [70] [71] [72] [73] [74] [75] [76] [77] [78] [79] [80] [81] [82] [83] [84] [85] [86] [87] [88] [89] [90]) (<local>
+ Ok [97] [98] [99] [100] [101] [102] [103] [104] [105] [106] [107] [108] [109] [110] [111] [112] [113] [114] [115] [116] [117] [118] [119] [120] [121] [122]) (<local>
+ Ok [48] [49] [50] [51] [52] [53] [54] [55] [56] [57]) (<local>
+ Ok) ) ) )
+(some charht values had to be adjusted by as much as 0.06413pt)
+Font metrics written on ecti0800.tfm.
+Output written on ecti0800.600gf (256 characters, 43600 bytes).
+Transcript written on ecti0800.log.
+mktexpk: <local>/fonts/pk/ljfour/jknappen/ec/ecti0800.600pk: successfully generated.
+ )
+(see the transcript file for additional information) <<local>/fonts/pk/ljfour/jknappen/ec/ecti0800.600pk>
+kpathsea: Running mktexpk --mfmode / --bdpi 600 --mag 1+0/600 --dpi 600 ecrm0800
+mktexpk: Running mf-nowin -progname=mf \mode:=ljfour; mag:=1+0/600; nonstopmode; input ecrm0800
+This is METAFONT, Version 2.71828182 (TeX Live 2025/dev/Debian) (preloaded base=mf)
+
+(<local> (<local>) (<local> (<local>
+ Ok (<local>
+ Ok) (<local>
+ Ok) (<local>
+ Ok [192] [193] [194] [195] [196] [197] [198] [199] [200] [201] [202] [203] [204] [205] [206] [207] [208] [209] [210] [211] [212] [213] [214] [215] [216] [217] [218] [219] [220] [221] [222] [223]) (<local>
+ Ok [224] [225] [226] [227] [228] [229] [230] [231] [232] [233] [234] [235] [236] [237] [238] [239] [240] [241] [242] [243] [244] [245] [246] [247] [248] [249] [250] [251] [252] [253] [254] [255]) (<local>
+ Ok [128] [129] [130] [131] [132] [133] [134] [135] [136] [137] [138] [139] [140] [141] [142] [143] [144] [145] [146] [147] [148] [149] [150] [151] [152] [153] [154] [155] [156] [157]) (<local>
+ Ok [158] [160] [161] [162] [163] [164] [165] [166] [167] [168] [169] [170] [171] [172] [173] [174] [175] [176] [177] [178] [179] [180] [181] [182] [183] [184] [185] [186] [187] [188]) (<local>
+ Ok [94] [126] [23] [40] [41] [60] [124] [62] [91] [93] [92] [123] [125] [95] [127] [32]) (<local>
+ Ok [14] [15] [19] [20] [13] [18] [33] [39] [42] [43] [44] [46] [47] [58] [59] [61] [96] [189] [17] [45] [16] [21] [22]) (<local>
+ Ok [0] [1] [2] [3] [4] [5] [6] [7] [8] [9] [10] [11] [12]) (<local>
+ Ok [24] [34] [35] [36] [37] [64] [191] [159]) (<local>
+ Ok [25] [26] [28] [27] [29] [30] [31]) (<local>
+ Ok [38] [63] [190]) (<local>
+ Ok [65] [66] [67] [68] [69] [70] [71] [72] [73] [74] [75] [76] [77] [78] [79] [80] [81] [82] [83] [84] [85] [86] [87] [88] [89] [90]) (<local>
+ Ok [97] [98] [99] [100] [101] [102] [103] [104] [105] [106] [107] [108] [109] [110] [111] [112] [113] [114] [115] [116] [117] [118] [119] [120] [121] [122]) (<local>
+ Ok [48] [49] [50] [51] [52] [53] [54] [55] [56] [57]) (<local>
+ Ok) ) ) )
+(some charht values had to be adjusted by as much as 0.06445pt)
+Font metrics written on ecrm0800.tfm.
+Output written on ecrm0800.600gf (256 characters, 41732 bytes).
+Transcript written on ecrm0800.log.
+mktexpk: <local>/fonts/pk/ljfour/jknappen/ec/ecrm0800.600pk: successfully generated.
+ <<local>/fonts/pk/ljfour/jknappen/ec/ecrm0800.600pk>
+kpathsea: Running mktexpk --mfmode / --bdpi 600 --mag 1+0/600 --dpi 600 ecbx1095
+mktexpk: Running mf-nowin -progname=mf \mode:=ljfour; mag:=1+0/600; nonstopmode; input ecbx1095
+This is METAFONT, Version 2.71828182 (TeX Live 2025/dev/Debian) (preloaded base=mf)
+
+(<local> (<local>) (<local> (<local>
+ Ok (<local>
+ Ok) (<local>
+ Ok) (<local>
+ Ok [192] [193] [194] [195] [196] [197] [198] [199] [200] [201] [202] [203] [204] [205] [206] [207] [208] [209] [210] [211] [212] [213] [214] [215] [216] [217] [218] [219] [220] [221] [222] [223]) (<local>
+ Ok [224] [225] [226] [227] [228] [229] [230] [231] [232] [233] [234] [235] [236] [237] [238] [239] [240] [241] [242] [243] [244] [245] [246] [247] [248] [249] [250] [251] [252] [253] [254] [255]) (<local>
+ Ok [128] [129] [130] [131] [132] [133] [134] [135] [136] [137] [138] [139] [140] [141] [142] [143] [144] [145] [146] [147] [148] [149] [150] [151] [152] [153] [154] [155] [156] [157]) (<local>
+ Ok [158] [160] [161] [162] [163] [164] [165] [166] [167] [168] [169] [170] [171] [172] [173] [174] [175] [176] [177] [178] [179] [180] [181] [182] [183] [184] [185] [186] [187] [188]) (<local>
+ Ok [94] [126] [23] [40] [41] [60] [124] [62] [91] [93] [92] [123] [125] [95] [127] [32]) (<local>
+ Ok [14] [15] [19] [20] [13] [18] [33] [39] [42] [43] [44] [46] [47] [58] [59] [61] [96] [189] [17] [45] [16] [21] [22]) (<local>
+ Ok [0] [1] [2] [3] [4] [5] [6] [7] [8] [9] [10] [11] [12]) (<local>
+ Ok [24] [34] [35] [36] [37] [64] [191] [159]) (<local>
+ Ok [25] [26] [28] [27] [29] [30] [31]) (<local>
+ Ok [38] [63] [190]) (<local>
+ Ok [65] [66] [67] [68] [69] [70] [71] [72] [73] [74] [75] [76] [77] [78] [79] [80] [81] [82] [83] [84] [85] [86] [87] [88] [89] [90]) (<local>
+ Ok [97] [98] [99] [100] [101] [102] [103] [104] [105] [106] [107] [108] [109] [110] [111] [112] [113] [114] [115] [116] [117] [118] [119] [120] [121] [122]) (<local>
+ Ok [48] [49] [50] [51] [52] [53] [54] [55] [56] [57]) (<local>
+ Ok) ) ) )
+Font metrics written on ecbx1095.tfm.
+Output written on ecbx1095.600gf (256 characters, 54848 bytes).
+Transcript written on ecbx1095.log.
+mktexpk: <local>/fonts/pk/ljfour/jknappen/ec/ecbx1095.600pk: successfully generated.
+ <<local>/fonts/pk/ljfour/jknappen/ec/ecbx1095.600pk>
+kpathsea: Running mktexpk --mfmode / --bdpi 600 --mag 1+0/600 --dpi 600 ecti1095
+mktexpk: Running mf-nowin -progname=mf \mode:=ljfour; mag:=1+0/600; nonstopmode; input ecti1095
+This is METAFONT, Version 2.71828182 (TeX Live 2025/dev/Debian) (preloaded base=mf)
+
+(<local> (<local>) (<local> (<local>
+ Ok (<local>
+ Ok) (<local>
+ Ok) (<local>
+ Ok [158] [160] [161] [162] [163] [164] [165] [166] [167] [168] [169] [170] [171] [172] [173] [174] [175] [176] [177] [178] [179] [180] [181] [182] [183] [184] [185] [186] [187] [188]) (<local>
+ Ok [224] [225] [226] [227] [228] [229] [230] [231] [232] [233] [234] [235] [236] [237] [238] [239] [240] [241] [242] [243] [244] [245] [246] [247] [248] [249] [250] [251] [252] [253] [254] [255]) (<local>
+ Ok [192] [193] [194] [195] [196] [197] [198] [199] [200] [201] [202] [203] [204] [205] [206] [207] [208] [209] [210] [211] [212] [213] [214] [215] [216] [217] [218] [219] [220] [221] [222] [223]) (<local>
+ Ok [128] [129] [130] [131] [132] [133] [134] [135] [136] [137] [138] [139] [140] [141] [142] [143] [144] [145] [146] [147] [148] [149] [150] [151] [152] [153] [154] [155] [156] [157]) (<local>
+ Ok [94] [126] [23] [40] [41] [60] [124] [62] [91] [93] [92] [123] [125] [95] [127] [32]) (<local>
+ Ok [14] [15] [19] [20] [13] [18] [33] [39] [42] [43] [44] [46] [47] [58] [59] [61] [96] [189] [17] [45] [16] [21] [22]) (<local>
+ Ok [0] [1] [2] [3] [4] [5] [6] [7] [8] [9] [10] [11] [12]) (<local>
+ Ok [24] [34] [35] [36] [37] [64] [191] [159]) (<local>
+ Ok [25] [26] [27] [28] [29] [30] [31]) (<local>
+ Ok [38] [63] [190]) (<local>
+ Ok [65] [66] [67] [68] [69] [70] [71] [72] [73] [74] [75] [76] [77] [78] [79] [80] [81] [82] [83] [84] [85] [86] [87] [88] [89] [90]) (<local>
+ Ok [97] [98] [99] [100] [101] [102] [103] [104] [105] [106] [107] [108] [109] [110] [111] [112] [113] [114] [115] [116] [117] [118] [119] [120] [121] [122]) (<local>
+ Ok [48] [49] [50] [51] [52] [53] [54] [55] [56] [57]) (<local>
+ Ok) ) ) )
+(some charht values had to be adjusted by as much as 0.06808pt)
+Font metrics written on ecti1095.tfm.
+Output written on ecti1095.600gf (256 characters, 57920 bytes).
+Transcript written on ecti1095.log.
+mktexpk: <local>/fonts/pk/ljfour/jknappen/ec/ecti1095.600pk: successfully generated.
+ <<local>/fonts/pk/ljfour/jknappen/ec/ecti1095.600pk>
+kpathsea: Running mktexpk --mfmode / --bdpi 600 --mag 1+0/600 --dpi 600 ecrm1095
+mktexpk: Running mf-nowin -progname=mf \mode:=ljfour; mag:=1+0/600; nonstopmode; input ecrm1095
+This is METAFONT, Version 2.71828182 (TeX Live 2025/dev/Debian) (preloaded base=mf)
+
+(<local> (<local>) (<local> (<local>
+ Ok (<local>
+ Ok) (<local>
+ Ok) (<local>
+ Ok [192] [193] [194] [195] [196] [197] [198] [199] [200] [201] [202] [203] [204] [205] [206] [207] [208] [209] [210] [211] [212] [213] [214] [215] [216] [217] [218] [219] [220] [221] [222] [223]) (<local>
+ Ok [224] [225] [226] [227] [228] [229] [230] [231] [232] [233] [234] [235] [236] [237] [238] [239] [240] [241] [242] [243] [244] [245] [246] [247] [248] [249] [250] [251] [252] [253] [254] [255]) (<local>
+ Ok [128] [129] [130] [131] [132] [133] [134] [135] [136] [137] [138] [139] [140] [141] [142] [143] [144] [145] [146] [147] [148] [149] [150] [151] [152] [153] [154] [155] [156] [157]) (<local>
+ Ok [158] [160] [161] [162] [163] [164] [165] [166] [167] [168] [169] [170] [171] [172] [173] [174] [175] [176] [177] [178] [179] [180] [181] [182] [183] [184] [185] [186] [187] [188]) (<local>
+ Ok [94] [126] [23] [40] [41] [60] [124] [62] [91] [93] [92] [123] [125] [95] [127] [32]) (<local>
+ Ok [14] [15] [19] [20] [13] [18] [33] [39] [42] [43] [44] [46] [47] [58] [59] [61] [96] [189] [17] [45] [16] [21] [22]) (<local>
+ Ok [0] [1] [2] [3] [4] [5] [6] [7] [8] [9] [10] [11] [12]) (<local>
+ Ok [24] [34] [35] [36] [37] [64] [191] [159]) (<local>
+ Ok [25] [26] [28] [27] [29] [30] [31]) (<local>
+ Ok [38] [63] [190]) (<local>
+ Ok [65] [66] [67] [68] [69] [70] [71] [72] [73] [74] [75] [76] [77] [78] [79] [80] [81] [82] [83] [84] [85] [86] [87] [88] [89] [90]) (<local>
+ Ok [97] [98] [99] [100] [101] [102] [103] [104] [105] [106] [107] [108] [109] [110] [111] [112] [113] [114] [115] [116] [117] [118] [119] [120] [121] [122]) (<local>
+ Ok [48] [49] [50] [51] [52] [53] [54] [55] [56] [57]) (<local>
+ Ok) ) ) )
+(some charht values had to be adjusted by as much as 0.07599pt)
+Font metrics written on ecrm1095.tfm.
+Output written on ecrm1095.600gf (256 characters, 55424 bytes).
+Transcript written on ecrm1095.log.
+mktexpk: <local>/fonts/pk/ljfour/jknappen/ec/ecrm1095.600pk: successfully generated.
+ <<local>/fonts/pk/ljfour/jknappen/ec/ecrm1095.600pk>
+kpathsea: Running mktexpk --mfmode / --bdpi 600 --mag 1+0/600 --dpi 600 eccc1095
+mktexpk: Running mf-nowin -progname=mf \mode:=ljfour; mag:=1+0/600; nonstopmode; input eccc1095
+This is METAFONT, Version 2.71828182 (TeX Live 2025/dev/Debian) (preloaded base=mf)
+
+(<local> (<local>) (<local> (<local>
+ Ok (<local>
+ Ok) (<local>
+ Ok) (<local>
+ Ok [192] [193] [194] [195] [196] [197] [198] [199] [200] [201] [202] [203] [204] [205] [206] [207] [208] [209] [210] [211] [212] [213] [214] [215] [216] [217] [218] [219] [220] [221] [222] [223]) (<local>
+ Ok [128] [129] [130] [131] [132] [133] [134] [135] [136] [137] [138] [139] [140] [141] [142] [143] [144] [145] [146] [147] [148] [149] [150] [151] [152] [153] [154] [155] [156] [157]) (<local>
+ Ok [65] [66] [67] [68] [69] [70] [71] [72] [73] [74] [75] [76] [77] [78] [79] [80] [81] [82] [83] [84] [85] [86] [87] [88] [89] [90]) (<local>
+ Ok [94] [126] [23] [40] [41] [60] [124] [62] [91] [93] [92] [123] [125] [95] [127] [32]) (<local>
+ Ok [14] [15] [19] [20] [13] [18] [33] [39] [42] [43] [44] [46] [47] [58] [59] [61] [96] [189] [17] [45] [16] [21] [22]) (<local>
+ Ok [24] [34] [35] [36] [37] [64] [191] [159]) (<local>
+ Ok [38] [63] [190]) (<local>
+ Ok [48] [49] [50] [51] [52] [53] [54] [55] [56] [57]) (<local>
+ Ok) (<local>
+ Ok [25] [26] [27] [28] [29] [30] [31] [158]) (<local>
+ Ok [97] [98] [99] [100] [101] [102] [103] [104] [105] [106] [107] [108] [109] [110] [111] [112] [113] [114] [115] [116] [117] [118] [119] [120] [121] [122]) (<local>
+ Ok [224] [225] [226] [227] [228] [229] [230] [231] [232] [233] [234] [235] [236] [237] [238] [239] [240] [241] [242] [243] [244] [245] [246] [247] [248] [249] [250] [251] [252] [253] [254] [255]) (<local>
+ Ok [160] [161] [162] [163] [164] [165] [166] [167] [168] [169] [170] [171] [172] [173] [174] [175] [176] [177] [178] [179] [180] [181] [182] [183] [184] [185] [186] [187] [188]) (<local>
+ Ok) (<local>
+ Ok [0] [1] [2] [3] [4] [5] [6] [7] [8] [9] [10] [11] [12]) (<local>
+ Ok) ) ) )
+(some charht values had to be adjusted by as much as 0.0856pt)
+Font metrics written on eccc1095.tfm.
+Output written on eccc1095.600gf (256 characters, 56408 bytes).
+Transcript written on eccc1095.log.
+mktexpk: <local>/fonts/pk/ljfour/jknappen/ec/eccc1095.600pk: successfully generated.
+ <<local>/fonts/pk/ljfour/jknappen/ec/eccc1095.600pk><<local>><<local>><<local>><<local>><<local>><<local>><<local>></u
+sr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr6.pfb><<local>><<local>><<local>><<local>><<local>><<local>><<local>>
+Output written on <local>/compiled/french-diplomatic/fac.pdf (63 pages, 603778 bytes).
+SyncTeX written on <local>/compiled/french-diplomatic/fac.synctex.gz.
+Transcript written on <local>/compiled/french-diplomatic/fac.log.

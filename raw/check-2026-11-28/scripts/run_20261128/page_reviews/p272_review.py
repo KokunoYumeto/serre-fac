@@ -1,0 +1,7 @@
+import sys,csv
+sys.path.insert(0,'FAC_CHECK/scripts/run_20261128')
+import reader as r
+r.review(dict(page=272,rows=[2282],verdict='confirmed',reason='Entire French page, corrected layer and English component075 read, with enlarged alpha and cohomology indices, low f^k.g dot, Veronese twist and all three final bounds. Confirmed nk in the polynomial degree, nm in twists, subscript V_m, all n in bold Z in Proposition3, n>=1 in (a)/(b), n<=-1 in (c), and cited propositions5/7 of65 and theorem2 of74. The low dot is visible; no source repair needed.'))
+with (r.ROOT/'CHECK_EVENTS.tsv').open('a',newline='') as f:
+ csv.writer(f,delimiter='\t').writerow(['FAC-III-5-77-VERONESE-TWIST',r.now(),'GPT-6 Astra; effort not exposed; FAC-20261128-01','targeted proof check','The printed O_(V_m)(n)=O_V(nm) uses transport by the specified Veronese isomorphism phi_m:V -> V_m. On D(t_i), the target coordinate T_(i^m) pulls back to t_i^m; the local free generator T_(i^m)^n maps to t_i^(mn). The inverse sends a times t_i^(mn) to a times T_(i^m)^n under the same identification of base functions. Transition multipliers (T_(j^m)/T_(i^m))^n pull back to (t_j/t_i)^(mn), so these inverse local maps glue, in every integral degree n. This explicitly verifies the transport used in the formula without inserting a new symbol into the printed text.'])
+r.done(dict(page=272,findings='All layers agree. Confirmed the low multiplication dot and the nm/nk indices. Checked the explicit local generator maps and inverse underlying the Veronese twist identity.',reviewed_rows=[2282]))

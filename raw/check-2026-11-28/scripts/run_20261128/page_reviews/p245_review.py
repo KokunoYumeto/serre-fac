@@ -1,0 +1,10 @@
+import sys
+sys.path.insert(0,'FAC_CHECK/scripts/run_20261128')
+import reader as r
+p=next((r.ROOT/'sources/english/components').glob('050*'))
+r.change(dict(file=str(p.relative_to(r.ROOT)),layer='English',printed_page='245',line='Proposition 3 proof, after cohomology equality',statement='FAC-III-1-52-P3',old='Let $P_1,\\cdots,P_{k+1}$ be homogeneous polynomials satisfying the',new='On the other hand, let $P_1,\\cdots,P_{k+1}$ be homogeneous polynomials satisfying the',evidence='corrects the earlier run: printed p.245, enlarged transition crop, has Soient d’autre part P_1,...,P_{k+1}. Restore the omitted connective d’autre part; the polynomials and their properties remain identical.',kind='translation',confidence='high; second reading pending'))
+ids=list(range(1112,1121))+[2109,2110,2111,2113,2114]+list(range(2740,2750))+[2989]
+r.review(dict(page=245,rows=ids,verdict='confirmed',reason='All bands and all three layers read; monomial exponents, Veronese target N-1, alternating-cochain prime and n, finite union and added transition enlarged threefold. Gothic B is clearly printed here. Confirmed centered dots, inline formulas and ordinary-height union with right-hand index. The extra final clause removed by 1120 has no printed counterpart. Restored the omitted d’autre part connective. French layers coincide.'))
+r.review(dict(page=245,rows=[2108,2112,2115],verdict='amended',reason='The scan supports inline placement but not the intermediate qquad prose/condition or oversized union. Final rows 2741, 2745 and 2749 restore the printed running conditions and ordinary-height union; confirmed from enlarged images.'))
+r.done(dict(page=245,findings='French layers coincide. Confirmed the Veronese and support-dimension proof text and the curve-cover definitions. Restored omitted d’autre part in English. Enlarged all small exponents/prime and the finite union. Empty finite-set edge in the cover argument reserved for a proof note; no silent insertion in the edition.',reviewed_rows=ids+[2108,2112,2115]))
+r.render(246)

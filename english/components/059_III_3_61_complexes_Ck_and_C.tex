@@ -16,21 +16,21 @@ space with values in a coherent algebraic sheaf}
 \textbf{61. The complexes $C_k(M)$ and $C(M)$.}
 We retain the notation of \hyperref[fac:III:1:no:51]{nos.~51} and
 \hyperref[fac:III:2:no:56]{56}. In particular, $I$ will denote the
-interval $\{0,1,\ldots,r\}$, and $S$ will denote the graded algebra
-$K[t_0,\ldots,t_r]$.
+interval $\{0,1,\cdots,r\}$, and $S$ will denote the graded algebra
+$K[t_0,\cdots,t_r]$.
 
 Let $M$ be a graded $S$-module, and let $k$ and $q$ be two integers
 $\geq0$. We shall define a group $C^q_k(M)$. An element of $C^q_k(M)$ is
 a mapping
 \phantomsection\label{fac:III:3:no:61:formula:cochain-value}
 \[
-(i_0,\ldots,i_q)\longmapsto m\langle i_0\cdots i_q\rangle
+(i_0,\cdots,i_q)\to m\langle i_0\cdots i_q\rangle
 \]
-that assigns to every sequence $(i_0,\ldots,i_q)$ of $q+1$ elements of
+that assigns to every sequence $(i_0,\cdots,i_q)$ of $q+1$ elements of
 $I$ a homogeneous element of $M$ of degree $k(q+1)$ and is alternating
-in $i_0,\ldots,i_q$. In particular,
+in $i_0,\cdots,i_q$. In particular,
 $m\langle i_0\cdots i_q\rangle=0$ if two of the indices
-$i_0,\ldots,i_q$ are equal. Addition in $C^q_k(M)$ and multiplication by
+$i_0,\cdots,i_q$ are equal. Addition in $C^q_k(M)$ and multiplication by
 an element $\lambda\in K$ are defined in the evident way, and $C^q_k(M)$
 is a \textit{vector space over $K$}.
 
@@ -38,30 +38,31 @@ If $m$ is an element of $C^q_k(M)$, define $dm\in C^{q+1}_k(M)$ by
 \phantomsection\label{fac:III:3:no:61:formula:differential}
 \[
 (dm)\langle i_0\cdots i_{q+1}\rangle
-=\sum_{j=0}^{j=q+1}(-1)^j t_{i_j}^k.
-  m\langle i_0\cdots\widehat{\imath}_j\cdots i_{q+1}\rangle.
+=\sum\nolimits_{j=0}^{j=q+1}(-1)^j t_{i_j}^k.
+  m\langle i_0\cdots\hat{\imath}_j\cdots i_{q+1}\rangle.
 \]
+
 \phantomsection\label{fac:III:3:no:61:formula:complex-Ck}
 A direct calculation shows that $d\circ d=0$. Hence the direct sum
-$C_k(M)=\sum_{q=0}^{q=r}C^q_k(M)$, equipped with the coboundary operator
+$C_k(M)=\displaystyle\sum\nolimits_{q=0}^{q=r}C^q_k(M)$, equipped with the coboundary operator
 $d$, is a \textit{complex}; its $q$-th cohomology group will be denoted
 by $H^q_k(M)$.
 
 (Following [11], let us mention another interpretation of the elements
 of $C^q_k(M)$. Introduce $r+1$ differential symbols
-$dx_0,\ldots,dx_r$, and associate with every $m\in C^q_k(M)$ the
+$dx_0,\cdots,dx_r$, and associate with every $m\in C^q_k(M)$ the
 ``differential form'' of degree $q+1$
 \phantomsection\label{fac:III:3:no:61:formula:omega-m}
 \[
-\omega_m=\sum_{i_0<\cdots<i_q}
+\omega_m=\sum\nolimits_{i_0<\cdots<i_q}
 m\langle i_0\cdots i_q\rangle\,
 dx_{i_0}\wedge\cdots\wedge dx_{i_q}.
 \]
 \phantomsection\label{fac:III:3:no:61:formula:alpha-k}
-If $\alpha_k=\sum_{i=0}^{i=r}t_i^k\,dx_i$, then
+If $\alpha_k=\displaystyle\sum\nolimits_{i=0}^{i=r}t_i^k\,dx_i$, then
 \phantomsection\label{fac:III:3:no:61:formula:omega-dm}
 \[
-\omega_{dm}=\alpha_k\wedge\omega_m;
+\omega_{dm}=\alpha_k\wedge\omega_m,
 \]
 in other words, the coboundary operation becomes exterior
 multiplication by the form $\alpha_k$.)
@@ -74,6 +75,7 @@ $\rho^h_k:C^q_k(M)\to C^q_h(M)$ be the homomorphism defined by
 =(t_{i_0}\cdots t_{i_q})^{h-k}
 m\langle i_0\cdots i_q\rangle.
 \]
+
 We have $\rho^h_k\circ d=d\circ\rho^h_k$, and
 $\rho^l_h\circ\rho^h_k=\rho^l_k$ if $k\leq h\leq l$. We may therefore
 \phantomsection\label{fac:III:3:no:61:formula:direct-limit-complex}
@@ -84,13 +86,13 @@ Since cohomology commutes with direct limits (cf. [6], Chapter V,
 Proposition~9.3*),
 \phantomsection\label{fac:III:3:no:61:formula:direct-limit-cohomology}
 \[
-H^q(M)=\varinjlim_{k\to\infty}H^q_k(M).
+H^q(M)=\lim\nolimits_{k\to\infty}H^q_k(M).
 \]
 
 Every homomorphism $\varphi:M\to M'$ defines a homomorphism
 \phantomsection\label{fac:III:3:no:61:formula:functorial-chain-map}
 \[
-\varphi:C_k(M)\longrightarrow C_k(M')
+\varphi:C_k(M)\to C_k(M')
 \]
 by the formula
 $\varphi(m)\langle i_0\cdots i_q\rangle
@@ -100,9 +102,9 @@ homomorphisms commute with the coboundary and therefore define
 homomorphisms
 \phantomsection\label{fac:III:3:no:61:formula:functorial-cohomology}
 \[
-\varphi:H^q_k(M)\longrightarrow H^q_k(M')
+\varphi:H^q_k(M)\to H^q_k(M')
 \qquad\text{and}\qquad
-\varphi:H^q(M)\longrightarrow H^q(M').
+\varphi:H^q(M)\to H^q(M').
 \]
 If
 $0\to M\to M'\to M''\to0$ is exact, then so is the sequence of
@@ -111,9 +113,9 @@ $0\to C_k(M)\to C_k(M')\to C_k(M'')\to0$, and hence there is an exact
 cohomology sequence
 \phantomsection\label{fac:III:3:no:61:formula:long-exact-sequence}
 \[
-\cdots\longrightarrow H^q_k(M')\longrightarrow H^q_k(M'')
-\longrightarrow H^{q+1}_k(M)\longrightarrow H^{q+1}_k(M')
-\longrightarrow\cdots.
+\cdots\to H^q_k(M')\to H^q_k(M'')
+\to H^{q+1}_k(M)\to H^{q+1}_k(M')
+\to\cdots
 \]
 The same results hold for $C(M)$ and the $H^q(M)$.
 

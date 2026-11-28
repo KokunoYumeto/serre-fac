@@ -1,0 +1,7 @@
+import sys
+sys.path.insert(0,'FAC_CHECK/scripts/run_20261128')
+import reader as r
+r.change(dict(file='sources/english/components/036_II_2_38_coherent_algebraic_sheaves.tex',layer='English',printed_page='231',line='last paragraph, references 48 and 57',statement='no. 38 examples',old='others will appear later, notably in nos.~',new='others will appear later, cf. notably nos.~',evidence='corrects the earlier run: printed p. 231 at the end of no. 38, 400-dpi bands and enlarged presentation/reference crop, reads cf. nos 48, 57 notamment. Revision b retains the abbreviation cf.; both references keep their exact existing targets.',kind='terminology',confidence='high; second reading pending'))
+r.review(dict(page=231,rows=list(range(688,714))+[2032,2033,2616,2617,2980],verdict='confirmed',reason='Read all three layers against the new 400-dpi bands; enlarged the presentation and reference line. Gothic J,F,G and calligraphic O, x,V subscripts, q-to-p presentation, short arrows, numbering and references are printed as retained. The French layers coincide on this page. The omitted cf. is restored without changing either anchor.'))
+r.done(dict(page=231,findings='Entire page read in all layers, including no. 37 conclusion, no. 38 and no. 39. No corrected-French departure. Confirmed Gothic sheaves versus calligraphic O, the local presentation O_V^q -> O_V^p and the ideal image O -> O_V. Added the missing cf. before references 48 and 57 under the revised register standard.',reviewed_rows=list(range(688,714))+[2032,2033,2616,2617,2980]))
+r.render(232)

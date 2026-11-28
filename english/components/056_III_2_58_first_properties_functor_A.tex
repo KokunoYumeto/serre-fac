@@ -4,65 +4,57 @@
 % English source-first translation; printed grammatical slip corrected transparently and logged.
 
 \phantomsection\label{fac:III:2:no:58}
-\textbf{58. First properties of the functor $\mathcal{A}(M)$.}
+\textbf{58. First properties of the functor $\mathfrak{A}(M)$.}
 
 \phantomsection\label{fac:III:2:no:58:prop:3}
-\textsc{Proposition 3.} \textit{The functor $M\mapsto\mathcal{A}(M)$ is exact.}
+\textsc{Proposition 3.} \textit{The functor $\mathfrak{A}(M)$ is exact.}
 
 Let
 \phantomsection\label{fac:III:2:no:58:formula:graded-exact-sequence}
-\[
-M\xrightarrow{\alpha}M'\xrightarrow{\beta}M''
-\]
+$M\overset{\alpha}{\to}M'\overset{\beta}{\to}M''$
 be an exact sequence of graded $S$-modules, and let us show that the
 sequence
 \phantomsection\label{fac:III:2:no:58:formula:stalk-exact-sequence}
-\[
-M_x\xrightarrow{\alpha}M'_x\xrightarrow{\beta}M''_x
-\]
+$M_x\overset{\alpha}{\to}M'_x\overset{\beta}{\to}M''_x$
 is also exact. Let $m'/Q\in M'_x$ be an element of the kernel of $\beta$.
 By the \hyperref[fac:III:2:no:57:def:M-U]{definition of $M''_x$}, there exists $R\in S(x)$ such that
 $R\beta(m')=0$. But then there exists $m\in M$ such that
 $\alpha(m)=Rm'$, and
 \phantomsection\label{fac:III:2:no:58:formula:preimage}
-\[
-\alpha\!\left(\frac{m}{RQ}\right)=\frac{m'}{Q},
-\]
+$\alpha(m/RQ)=m'/Q,$
 as required. (Compare \hyperref[fac:II:4:lemma:1]{no.~48, Lemma~1}.)
 
 \phantomsection\label{fac:III:2:no:58:prop:4}
 \textsc{Proposition 4.} \textit{If $M$ is a graded $S$-module and $n$ is
-an integer, then $\mathcal{A}(M(n))$ is canonically isomorphic to
-$\mathcal{A}(M)(n)$.}
+an integer, then $\mathfrak{A}(M(n))$ is canonically isomorphic to
+$\mathfrak{A}(M)(n)$.}
 
 Let $i\in I$, $x\in U_i$, and $m/Q\in M(n)_x$, with
 $m\in M(n)_p$, $Q\in S(x)$, and $\deg Q=p$. Set
 \phantomsection\label{fac:III:2:no:58:formula:eta}
 \[
-\eta_{i,x}(m/Q)=\frac{m}{t_i^nQ}\in M_x,
+\eta_{i,x}(m/Q)=m/t_i^nQ\in M_x,
 \]
 which is legitimate since $m\in M_{n+p}$ and $t_i^nQ\in S(x)$. It is
 immediate that $\eta_{i,x}:M(n)_x\to M_x$ is bijective for every
 $x\in U_i$, and defines an isomorphism $\eta_i$ from
-$\mathcal{A}(M(n))$ onto $\mathcal{A}(M)$ over $U_i$. Moreover,
+$\mathfrak{A}(M(n))$ onto $\mathfrak{A}(M)$ over $U_i$. Moreover,
 \phantomsection\label{fac:III:2:no:58:formula:eta-transition}
-\[
-\eta_i\circ\eta_j^{-1}=\theta_{ij}(n)
-\]
+$\eta_i\circ\eta_j^{-1}=\theta_{ij}(n)$
 over $U_i\cap U_j$. In view of the definition of the operation
-$\mathcal{F}(n)$ in \hyperref[fac:III:2:no:54]{no.~54}, and
+\hyperref[fac:III:2:no:54]{$\mathfrak{F}(n)$}, and
 \hyperref[fac:I:1:no:4:prop:4]{Proposition~4 of no.~4}, this proves that
-$\mathcal{A}(M(n))$ is isomorphic to
-$\mathcal{A}(M)(n)$.
+$\mathfrak{A}(M(n))$ is isomorphic to
+$\mathfrak{A}(M)(n)$.
 
 \phantomsection\label{fac:III:2:no:58:corollary}
-\textsc{Corollary.} \textit{$\mathcal{A}(S(n))$ is canonically isomorphic
+\textsc{Corollary.} \textit{$\mathfrak{A}(S(n))$ is canonically isomorphic
 to $\mathcal{O}(n)$.}
 
-Indeed, we have already said that $\mathcal{A}(S)$ is isomorphic to
+Indeed, we have already said that $\mathfrak{A}(S)$ is isomorphic to
 $\mathcal{O}$.
 
-(It is also directly evident that $\mathcal{A}(S(n))$ is isomorphic to
+(It is also directly evident that $\mathfrak{A}(S(n))$ is isomorphic to
 $\mathcal{O}'(n)$, since $\mathcal{O}'(n)_x$ consists precisely of the
 rational fractions $P/Q$ such that
 $\deg P-\deg Q=n$ and $Q\in S(x)$.)
@@ -70,44 +62,38 @@ $\deg P-\deg Q=n$ and $Q\in S(x)$.)
 \phantomsection\label{fac:III:2:no:58:prop:5}
 \textsc{Proposition 5.} \textit{Let $M$ be a graded $S$-module
 \hyperref[fac:III:2:no:56:def:TF]{satisfying condition (TF)}. Then the algebraic
-sheaf $\mathcal{A}(M)$ is coherent, and $\mathcal{A}(M)=0$ if and only if
-$M\in\mathcal{C}$.}
+sheaf $\mathfrak{A}(M)$ is coherent, and $\mathfrak{A}(M)=0$ if and only if
+$M\in\mathfrak{C}$.}
 
-If $M\in\mathcal{C}$, then for every $m\in M$ and every $x\in X$ there
+If $M\in\mathfrak{C}$, then for every $m\in M$ and every $x\in X$ there
 exists $Q\in S(x)$ such that $Qm=0$: it is enough to take $Q$ of
-sufficiently large degree. Thus $M_x=0$, whence $\mathcal{A}(M)=0$.
-
+sufficiently large degree. Thus $M_x=0$, whence $\mathfrak{A}(M)=0$.
 Now let $M$ be a graded $S$-module
 \hyperref[fac:III:2:no:56:def:TF]{satisfying condition (TF)}. There is a
-finitely generated homogeneous submodule $N$ of $M$ such that
-$M/N\in\mathcal{C}$. By what precedes and
+homogeneous submodule $N$ of $M$, of finite type, such that
+$M/N\in\mathfrak{C}$. By what precedes and
 \hyperref[fac:III:2:no:58:prop:3]{Proposition~3}, the map
-$\mathcal{A}(N)\to\mathcal{A}(M)$ is bijective, so it is enough to prove
-that $\mathcal{A}(N)$ is coherent. Since $N$ is finitely generated, there
+$\mathfrak{A}(N)\to\mathfrak{A}(M)$ is bijective, so it is enough to prove
+that $\mathfrak{A}(N)$ is coherent. Since $N$ is of finite type, there
 is an exact sequence
 \phantomsection\label{fac:III:2:no:58:formula:free-presentation}
-\[
-L^1\longrightarrow L^0\longrightarrow N\longrightarrow0,
-\]
-where $L^0$ and $L^1$ are finitely generated \textit{free} modules. By
+$L^1\to L^0\to N\to0,$
+where $L^0$ and $L^1$ are \textit{free} modules of finite type. By
 \hyperref[fac:III:2:no:58:prop:3]{Proposition~3}, the sequence
 \phantomsection\label{fac:III:2:no:58:formula:sheaf-presentation}
-\[
-\mathcal{A}(L^1)\longrightarrow\mathcal{A}(L^0)
-\longrightarrow\mathcal{A}(N)\longrightarrow0
-\]
+$\mathfrak{A}(L^1)\to\mathfrak{A}(L^0) \to\mathfrak{A}(N)\to0$
 is exact. By the corollary to
 \hyperref[fac:III:2:no:58:prop:4]{Proposition~4}, however,
-$\mathcal{A}(L^0)$ and $\mathcal{A}(L^1)$ are isomorphic to finite direct
+$\mathfrak{A}(L^0)$ and $\mathfrak{A}(L^1)$ are isomorphic to finite direct
 sums of sheaves $\mathcal{O}(n_i)$, and are therefore coherent. It follows
-that $\mathcal{A}(N)$ is coherent.
+that $\mathfrak{A}(N)$ is coherent.
 
 Finally, let $M$ be a graded $S$-module
 \hyperref[fac:III:2:no:56:def:TF]{satisfying (TF)} and such that
-$\mathcal{A}(M)=0$. By what precedes, we may suppose that $M$ is finitely
-generated. If $m$ is a homogeneous element of $M$, let
+$\mathfrak{A}(M)=0$. By what precedes, we may suppose that $M$ is of finite
+type. If $m$ is a homogeneous element of $M$, let
 $\mathfrak{a}_m$ be the annihilator of $m$, that is, the set of
-polynomials $Q\in S$ such that $Qm=0$; clearly $\mathfrak{a}_m$ is a
+polynomials $Q\in S$ such that $Q.m=0$; clearly $\mathfrak{a}_m$ is a
 homogeneous ideal. Moreover, the assumption $M_x=0$ for every $x\in X$
 implies that the zero locus of $\mathfrak{a}_m$ in $K^{r+1}$ is empty or
 reduced to $\{0\}$. Hilbert's Nullstellensatz then shows that every
@@ -126,8 +112,8 @@ and let $\varphi:M\to M'$ be a
 homomorphism. The homomorphism}
 \phantomsection\label{fac:III:2:no:58:formula:A-phi}
 \[
-\mathcal{A}(\varphi):\mathcal{A}(M)\longrightarrow\mathcal{A}(M')
+\mathfrak{A}(\varphi):\mathfrak{A}(M)\to\mathfrak{A}(M')
 \]
-\textit{is injective (respectively surjective, bijective) if and only if
-$\varphi$ is $\mathcal{C}$-injective (respectively
-$\mathcal{C}$-surjective, $\mathcal{C}$-bijective).}
+\textit{is injective (resp. surjective, bijective) if and only if
+$\varphi$ is $\mathfrak{C}$-injective (resp.
+$\mathfrak{C}$-surjective, $\mathfrak{C}$-bijective).}

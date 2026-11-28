@@ -1,0 +1,9 @@
+import sys
+sys.path.insert(0,'FAC_CHECK/scripts/run_20261128')
+import reader as r
+p=next((r.ROOT/'sources/english/components').glob('054*'))
+r.change(dict(file=str(p.relative_to(r.ROOT)),layer='English',printed_page='248',line='no.56 opening',statement='FAC-III-2-56',old=r'\textbf{56. Graded modules.}'+'\n\n'+r'\phantomsection',new=r'\textbf{56. Graded modules.}'+'\n'+r'\phantomsection',evidence='corrects the earlier run: printed p.248 starts Soit S immediately after the no.56 heading in the same paragraph. Both French layers already restore this in 1184–1185. Remove the extra English paragraph break while retaining the anchor.',kind='structure',confidence='high; second reading pending'))
+ids=list(range(1174,1197))+[1902,2132,2133,2135,2136]+list(range(2138,2146))+[2148,2149]+list(range(2763,2769))+[2770,2771,2774,2993]
+r.review(dict(page=248,rows=ids,verdict='confirmed',reason='All layers compared with complete bands and enlarged gluing, grading and complete shift details. Confirmed p/q/n exponents, primes, low product dots and absent outer dot in the annihilation identity, unparenthesized complement, approx glyphs, bold Z, full-size sums with right-hand bounds and n+p shifted index. Running head is excluded from body. French layers coincide. English no.56 paragraph seam now matches the print.'))
+r.review(dict(page=248,rows=[2131,2134],verdict='amended',reason='Inline placement is correct, but intermediate versions retained overlap prose inside math and oversized parentheses. Final 2764–2765 restore running overlap qualifiers and ordinary parentheses, visually confirmed in the enlargement.'))
+r.done(dict(page=248,findings='French layers coincide. Confirmed local extension and gluing exponents plus graded-module shift notation, with enlarged indices and sums. Repaired the extra English paragraph break after no.56; intermediate overlap rows amended by the recorded final forms.',reviewed_rows=ids+[2131,2134]))

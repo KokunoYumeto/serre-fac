@@ -1,0 +1,15 @@
+import sys
+sys.path.insert(0,'FAC_CHECK/scripts/run_20261128')
+import reader as r
+p73=next((r.ROOT/'sources/english/components').glob('073*'))
+p74=next((r.ROOT/'sources/english/components').glob('074*'))
+changes=[(p73,'remark, emphasized predicate','is locally a complete intersection','is \\textit{locally a complete intersection}','terminology','The enlarged remark visibly italicizes localement une intersection complete; preserve that authorial emphasis in the English under standard rule6.'),(p74,'continuation after cokernel display','\\]\nThis homomorphism is multiplication','\\]\nthis homomorphism is multiplication','translation','The displayed homomorphism ends with a semicolon and the printed comme continues its sentence; lower-case this keeps that continuation.')]
+for p,line,old,new,kind,why in changes:
+ r.change(dict(file=str(p.relative_to(r.ROOT)),layer='English',printed_page='270',line=line,statement='FAC-III-5-75/76',old=old,new=new,evidence='corrects the earlier run: printed p.270, whole bands and enlarged lci/cokernel crops. '+why,kind=kind,confidence='high; second reading pending'))
+old='% the final term hanging on a second line flush right. That is a line-breaking decision of the\n% compositor, not structure, so it is set here as one sequence.'
+new='% the final term hanging on a second line flush right. The multline display below preserves\n% that two-line arrangement of the printed sequence.'
+for layer,kind in [('french-diplomatic','as-printed'),('french-corrected','corrected')]:
+ r.change(dict(file='sources/'+layer+'/fac_body.tex',layer=kind,printed_page='270',line='page-source comment above the long exact sequence',statement='FAC-III-5-76',old=old,new=new,evidence='corrects the earlier run: printed p.270, enlarged Ext crop. The earlier source comment still said the sequence was set on one line, although the verified multline source now preserves the printed two-line arrangement. Update the nonprinting comment to describe that retained layout.',kind='structure',confidence='high; second reading pending'))
+ids=list(range(1730,1736))+[1882,1883,1885,1888,1889]+list(range(2272,2278))+list(range(2907,2911))+list(range(3034,3038))
+r.review(dict(page=270,rows=ids,verdict='confirmed',reason='All three layers compared, with enlarged resolution subscripts and arrows, lci emphasis, short inline alpha arrow, all Ext degrees and the right-hand second line, and cokernel semicolon. Confirmed Gothic J, low f.m, all q+1/p+1/p+2 exponents, the full proposition5.1 prime, and dim M/fM without added parentheses at the final occurrence. Repaired English authorial emphasis and sentence continuation; synchronized the obsolete nonprinting French layout comments.'))
+r.done(dict(page=270,findings='Confirmed all inherited readings and the two-line Ext sequence. Restored English authorial emphasis and lower-case continuation after the semicolon. Corrected the stale French comments describing the retained display. Zero-module dimension conventions reserved for notes, without altering this text.',reviewed_rows=ids))

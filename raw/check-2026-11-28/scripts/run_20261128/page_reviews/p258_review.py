@@ -1,0 +1,10 @@
+import sys,csv
+sys.path.insert(0,'FAC_CHECK/scripts/run_20261128')
+import reader as r
+ids=list(range(1512,1563))+list(range(2198,2202))+list(range(2834,2839))
+r.review(dict(page=258,rows=ids,verdict='confirmed',reason='All layers read against complete 400-dpi bands and enlarged homogeneous fraction, nu, alpha-beta composite and binomial. Confirmed Gothic A/C/F/U versus script O, primed H, short arrows including both labelled inline arrows, slash fraction, all degree/shift indices, running-head omission and paragraph after nu. The r>=1 correction in Proposition 8 agrees with the separate P^0 calculation; author text and English remain otherwise unchanged.'))
+with (r.ROOT/'CHECK_EVENTS.tsv').open('a',newline='') as f:
+ w=csv.writer(f,delimiter='\t')
+ w.writerow(['AUD-M258-R0-recheck-20261128',r.now(),'GPT-6 Astra; effort not exposed; FAC-20261128-01','targeted proof check','On P^0(K), O(n) is the space K t0^n of homogeneous degree-n regular functions on K minus {0}. The map c t0^n to c is a linear isomorphism with inverse c to c t0^n, so H^0=K for every integer n. At n=0 the printed convention binom(-1,0)=0 and positive-beta basis give zero. Thus the r>=1 restriction in corrected Proposition 8 is justified; its higher-dimensional basis is the image under iota of the basis checked on pp.255–256.'])
+ w.writerow(['FAC-III-3-64-inverse-recheck-20261128',r.now(),'GPT-6 Astra; effort not exposed; FAC-20261128-01','targeted proof check','For each ordered index set J let T_J be its coordinate product. A cochain P_J/T_J^k maps under nu to [k,(P_J)]. Raising k to h replaces P_J by T_J^(h-k)P_J, exactly rho_k^h, hence gives the same direct-limit class. Finitely many index sets permit a common k. Iota nu returns each fraction, while nu iota returns [k,m]; their two composites are identities. The numerator degree n+k(q+1) is precisely degree k(q+1) in S(n).'])
+r.done(dict(page=258,findings='All existing scan corrections confirmed; original Proposition 8 requires r>=1 for its top-degree dimension and basis assertion. Rechecked the explicit inverse to the cochain comparison map. No further source changes.',reviewed_rows=ids))

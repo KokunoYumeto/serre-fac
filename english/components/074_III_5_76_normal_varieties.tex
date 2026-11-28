@@ -9,28 +9,26 @@
 \textbf{76. Normal varieties.} We shall need the \hyperref[fac:III:5:no:76:lemma:2]{following lemma}.
 
 \phantomsection\label{fac:III:5:no:76:lemma:2}
-\textsc{Lemma 2.} \textit{Let $M$ be a finitely generated
-$\mathcal O_x$-module, and let $f$ be a noninvertible element of
-$\mathcal O_x$ such that $f\cdot m=0$ implies $m=0$ whenever $m\in M$.
+\textsc{Lemma 2.} \textit{Let $M$ be an
+$\mathcal O_x$-module of finite type, and let $f$ be a noninvertible element of
+$\mathcal O_x$ such that $f.m=0$ implies $m=0$ whenever $m\in M$.
 The dimension of the $\mathcal O_x$-module $M/fM$ is then equal to the
 dimension of $M$ increased by one.}
 
 By hypothesis there is an exact sequence
 \phantomsection\label{fac:III:5:no:76:formula:short-exact}
-\[
-0\longrightarrow M\overset\alpha\longrightarrow M
-\longrightarrow M/fM\longrightarrow0,
-\]
-where $\alpha$ is multiplication by $f$. If $N$ is a finitely
-generated $\mathcal O_x$-module, there is therefore an exact sequence
+$0\to M\overset\alpha\to M \to M/fM\to0,$
+where $\alpha$ is multiplication by $f$. If $N$ is an
+$\mathcal O_x$-module of finite type, there is therefore an exact sequence
 \phantomsection\label{fac:III:5:no:76:formula:long-exact}
-\[
-\cdots\longrightarrow\operatorname{Ext}_{\mathcal O_x}^q(M,N)
+\begin{multline*}
+\cdots\to\operatorname{Ext}_{\mathcal O_x}^q(M,N)
 \overset\alpha\longrightarrow\operatorname{Ext}_{\mathcal O_x}^q(M,N)
-\longrightarrow\operatorname{Ext}_{\mathcal O_x}^{q+1}(M/fM,N)
-\longrightarrow\operatorname{Ext}_{\mathcal O_x}^{q+1}(M,N)
-\longrightarrow\cdots .
-\]
+\to\operatorname{Ext}_{\mathcal O_x}^{q+1}(M/fM,N)
+\to \\
+\operatorname{Ext}_{\mathcal O_x}^{q+1}(M,N)
+\to\cdots
+\end{multline*}
 
 Let $p$ be the dimension of $M$. Taking $q=p+1$ in the
 \hyperref[fac:III:5:no:76:formula:long-exact]{preceding exact
@@ -44,12 +42,12 @@ $\operatorname{Ext}_{\mathcal O_x}^{p+1}(M/fM,N)$ with the cokernel of
 \phantomsection\label{fac:III:5:no:76:formula:cokernel-map}
 \[
 \operatorname{Ext}_{\mathcal O_x}^p(M,N)
-\overset\alpha\longrightarrow\operatorname{Ext}_{\mathcal O_x}^p(M,N).
+\overset\alpha\longrightarrow\operatorname{Ext}_{\mathcal O_x}^p(M,N);
 \]
-This homomorphism is multiplication by $f$; since $f$ is not invertible
+this homomorphism is multiplication by $f$; since $f$ is not invertible
 in the local ring $\mathcal O_x$, [6], Chapter~VIII,
 Proposition~5.1$'$ shows that its cokernel is nonzero. Thus
-$\dim(M/fM)\geq p+1$, completing the proof.
+$\dim M/fM\geq p+1$, completing the proof.
 
 We now prove a result closely related to the ``Enriques--Severi
 lemma,'' due to Zariski [19].
@@ -72,11 +70,11 @@ $\mathcal O_{x,V}$ is an integral domain, and
 $(\mathcal O_{x,V},f)$. Hence
 \phantomsection\label{fac:III:5:no:76:formula:first-dimension-step}
 \[
-\dim\mathcal O_{x,V}=\dim\bigl(\mathcal O_{x,V}/(f)\bigr)-1,
-\qquad (f)=f\cdot\mathcal O_{x,V}.
+\dim\mathcal O_{x,V}=\dim\mathcal O_{x,V}/(f)-1,
+\qquad\text{with}\quad (f)=f.\mathcal O_{x,V}.
 \]
 
-Since $\mathcal O_{x,V}$ is integrally closed, all the prime ideals
+Since $\mathcal O_{x,V}$ is integrally closed, all the associated prime ideals
 $\mathfrak p^\alpha$ of the principal ideal $(f)$ are minimal
 (cf. [12], p.~136, or [9], no.~37), and none is therefore equal to the
 maximal ideal $\mathfrak m$ of $\mathcal O_{x,V}$ (otherwise
@@ -87,12 +85,12 @@ of $g$ in $\mathcal O_x$, \hyperref[fac:III:5:no:76:lemma:2]{Lemma~2} applies to
 $(\mathcal O_{x,V}/(f),\bar g)$, and gives
 \phantomsection\label{fac:III:5:no:76:formula:second-dimension-step}
 \[
-\dim\bigl(\mathcal O_{x,V}/(f)\bigr)
-=\dim\bigl(\mathcal O_{x,V}/(f,g)\bigr)-1.
+\dim\mathcal O_{x,V}/(f)
+=\dim\mathcal O_{x,V}/(f,g)-1.
 \]
 But the \hyperref[fac:III:5:no:74:syzygy-bound]{syzygy theorem cited above} gives
-$\dim\bigl(\mathcal O_{x,V}/(f,g)\bigr)\leq r$. Therefore
-$\dim\bigl(\mathcal O_{x,V}/(f)\bigr)\leq r-1$ and
+$\dim\mathcal O_{x,V}/(f,g)\leq r$. Therefore
+$\dim\mathcal O_{x,V}/(f)\leq r-1$ and
 $\dim\mathcal O_{x,V}\leq r-2$, as required.
 
 \phantomsection\label{fac:III:5:no:76:cor}
@@ -102,7 +100,7 @@ $H^1(V,\mathcal O_V(-n))=0$ for all sufficiently large $n$.}
 \phantomsection\label{fac:III:5:no:76:remark:1}
 \textsc{Remarks.} (1) The
 \hyperref[fac:III:5:no:76:thm:4:proof]{argument above} is classical in the theory of
-syzygies. See, for example, W.~Gröbner, \textit{Moderne Algebraische
+syzygies. Cf., for example, W.~Gröbner, \textit{Moderne Algebraische
 Geometrie}, 152.6 and 153.1.
 
 \phantomsection\label{fac:III:5:no:76:remark:2}

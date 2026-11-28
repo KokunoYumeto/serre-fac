@@ -1,0 +1,8 @@
+import sys
+sys.path.insert(0,'FAC_CHECK/scripts/run_20261128')
+import reader as r
+p=next((r.ROOT/'sources/english/components').glob('071*'))
+r.change(dict(file=str(p.relative_to(r.ROOT)),layer='English',printed_page='267',line='continuation after the Hom-stalk display',statement='FAC-III-5-73',old='\\]\nUnder this identification',new='\\]\nunder this identification',evidence='corrects the earlier run: printed p.267, enlarged Hom-stalk display and following line. The display ends with a semicolon and cette identification continues the same sentence; use lower-case under in the English continuation.',kind='translation',confidence='high; second reading pending'))
+ids=list(range(1693,1704))+[1904]+list(range(2258,2263))+list(range(2885,2890))+list(range(2894,2898))+[3030]
+r.review(dict(page=267,rows=ids,verdict='confirmed',reason='All layers compared against the entire page and enlarged approximate-isomorphism sign, Gothic class C, fraction law, Hom-stalk formula and resolution. Confirmed the section5 heading, Gothic A and round script O, all Hom/Ext degree and stalk subscripts, phi/P acting on m/Pprime by phi(m)/PPprime, print’s slash association, short arrows, semicolon/comma/full-stop display punctuation and continuing paragraphs. The source speck above N has no repeated accent shape and is not introduced as a diacritic. Finite-type renderings preserve the same finite homogeneous generating surjections. Lower-cased the English continuation after the semicolon.'))
+r.done(dict(page=267,findings='Confirmed previous repairs and localization formulas; corrected one English sentence-continuation capital after a semicolon. French layers coincide on this page.',reviewed_rows=ids))

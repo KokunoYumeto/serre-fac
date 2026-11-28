@@ -1,0 +1,2022 @@
+This is pdfTeX, Version 3.141592653-2.6-1.40.26 (TeX Live 2025/dev/Debian) (preloaded format=pdflatex)
+ restricted \write18 enabled.
+entering extended mode
+(./Serre_FAC_English_complete_reference_v2.tex
+LaTeX2e <2024-11-01> patch level 2
+L3 programming layer <2025-01-18>
+(<local>
+Document Class: article 2024/06/29 v1.4n Standard LaTeX document class
+(<local>)) (<local>) (<local>) (<local> (<local>) (<local>)) (<local>) (<local>
+For additional information on amsmath, use the `?' option.
+(<local> (<local>)) (<local>) (<local>)) (<local> (<local>)) (<local>) (<local> (<local>) (<local>) (<local>)) (<local> (<local> (<local> (<local>)
+(<local>) (<local> (<local>))) (<local> (<local> (<local> (<local>) (<local>) (<local>))) (<local> (<local> (<local> (<local>)) (<local>)
+(<local> (<local>))) (<local>) (<local>)) (<local> (<local>) (<local>)) (<local> (<local> (<local>) (<local>) (<local>) (<local>)
+(<local>) (<local>) (<local>) (<local>) (<local>) (<local>) (<local>) (<local>) (<local>)) (<local>) (<local>)
+(<local>) (<local>) (<local>) (<local>) (<local>) (<local>) (<local>) (<local>) (<local>) (<local>) (<local>)
+(<local>) (<local>) (<local>) (<local>) (<local>))) (<local>) (<local>) (<local>) (<local>)) (<local> (<local> (<local>))
+(<local> (<local>)) (<local>)) (<local> (<local>) (<local>) (<local>))) (<local> (<local>) (<local>) (<local>)) (<local>
+(<local> (<local>))) (<local>) (<local>/tex/generic/fac-deps/ulem.sty) (<local>) (<local> (<local> (<local> (<local>))) (<local>) (<local> (<local>) (<local>)) (<local>) (<local>))
+(<local> (<local>) (<local>) (<local> (<local>) (<local> (<local>))) (<local>) (<local> (<local>) (<local> (<local>))) (<local>) (<local>) (<local>)
+(<local>) (<local>) (<local> (<local>)) (<local>)) (<local> (<local>) (<local> (<local>))) (<local>)
+No file Serre_FAC_English_complete_reference_v2.aux.
+(<local>
+[Loading MPS to PDF converter (version 2006.09.02).]
+) (<local> (<local>))
+*geometry* driver: auto-detecting
+*geometry* detected driver: pdftex
+(./components/001_opening_introduction_contents_and_I_1_1_2.tex
+
+LaTeX Warning: Hyper reference `fac:I' on page 1 undefined on input line 29.
+
+
+LaTeX Warning: Hyper reference `fac:I:1' on page 1 undefined on input line 29.
+
+
+LaTeX Warning: Hyper reference `fac:I:2' on page 1 undefined on input line 29.
+
+
+LaTeX Warning: Hyper reference `fac:I:3' on page 1 undefined on input line 29.
+
+(<local>) (<local>) (<local>) (<local>)
+
+LaTeX Warning: Hyper reference `fac:I:3:no:24' on page 1 undefined on input line 29.
+
+
+LaTeX Warning: Hyper reference `fac:I:3:no:25' on page 1 undefined on input line 29.
+
+
+LaTeX Warning: Hyper reference `fac:I:3:no:24' on page 1 undefined on input line 29.
+
+
+LaTeX Warning: Hyper reference `fac:II:3:no:47' on page 1 undefined on input line 29.
+
+
+LaTeX Warning: Hyper reference `fac:II' on page 1 undefined on input line 31.
+
+
+LaTeX Warning: Hyper reference `fac:II:2' on page 1 undefined on input line 31.
+
+
+LaTeX Warning: Hyper reference `fac:II:3' on page 1 undefined on input line 31.
+
+
+LaTeX Warning: Hyper reference `fac:II:4' on page 1 undefined on input line 31.
+
+
+LaTeX Warning: Hyper reference `fac:III' on page 1 undefined on input line 33.
+
+
+LaTeX Warning: Hyper reference `fac:III:2:no:56' on page 1 undefined on input line 33.
+
+
+LaTeX Warning: Hyper reference `fac:III:2:no:57' on page 1 undefined on input line 33.
+
+
+LaTeX Warning: Hyper reference `fac:III:2:no:59' on page 1 undefined on input line 33.
+
+
+LaTeX Warning: Hyper reference `fac:III:3:no:65' on page 1 undefined on input line 33.
+
+
+LaTeX Warning: Hyper reference `fac:III:3' on page 1 undefined on input line 33.
+
+
+LaTeX Warning: Hyper reference `fac:III:2:no:54' on page 1 undefined on input line 33.
+
+
+LaTeX Warning: Hyper reference `fac:III:3:no:65' on page 1 undefined on input line 33.
+
+
+LaTeX Warning: Hyper reference `fac:III:3:no:66' on page 1 undefined on input line 33.
+
+
+LaTeX Warning: Hyper reference `fac:III:4' on page 1 undefined on input line 33.
+
+
+LaTeX Warning: Hyper reference `fac:III:5' on page 1 undefined on input line 33.
+
+
+LaTeX Warning: Hyper reference `fac:III:6' on page 1 undefined on input line 33.
+
+
+[1{<local>/fonts/map/pdftex/fac-runtime/pdftex.map}]
+
+LaTeX Warning: Hyper reference `fac:III:3:no:66' on page 2 undefined on input line 35.
+
+
+LaTeX Warning: Hyper reference `fac:III:5:no:75' on page 2 undefined on input line 35.
+
+
+LaTeX Warning: Hyper reference `fac:III:5:no:76' on page 2 undefined on input line 35.
+
+
+LaTeX Warning: Hyper reference `fac:I' on page 2 undefined on input line 41.
+
+
+LaTeX Warning: Hyper reference `fac:I:1' on page 2 undefined on input line 43.
+
+
+LaTeX Warning: Hyper reference `fac:I:2' on page 2 undefined on input line 45.
+
+
+LaTeX Warning: Hyper reference `fac:I:3' on page 2 undefined on input line 47.
+
+
+LaTeX Warning: Hyper reference `fac:I:4' on page 2 undefined on input line 49.
+
+
+LaTeX Warning: Hyper reference `fac:II' on page 2 undefined on input line 52.
+
+
+LaTeX Warning: Hyper reference `fac:II:1' on page 2 undefined on input line 54.
+
+
+LaTeX Warning: Hyper reference `fac:II:2' on page 2 undefined on input line 56.
+
+
+LaTeX Warning: Hyper reference `fac:II:3' on page 2 undefined on input line 58.
+
+
+LaTeX Warning: Hyper reference `fac:II:4' on page 2 undefined on input line 60.
+
+
+LaTeX Warning: Hyper reference `fac:III' on page 2 undefined on input line 63.
+
+
+LaTeX Warning: Hyper reference `fac:III:1' on page 2 undefined on input line 65.
+
+
+LaTeX Warning: Hyper reference `fac:III:2' on page 2 undefined on input line 67.
+
+
+LaTeX Warning: Hyper reference `fac:III:3' on page 2 undefined on input line 69.
+
+
+LaTeX Warning: Hyper reference `fac:III:4' on page 2 undefined on input line 71.
+
+
+LaTeX Warning: Hyper reference `fac:III:5' on page 2 undefined on input line 73.
+
+
+LaTeX Warning: Hyper reference `fac:III:6' on page 2 undefined on input line 75.
+
+
+LaTeX Warning: Hyper reference `fac:I:1:no:1:data:item:a' on page 2 undefined on input line 96.
+
+
+LaTeX Warning: Hyper reference `fac:I:1:no:1:data:item:b' on page 2 undefined on input line 96.
+
+
+LaTeX Warning: Hyper reference `fac:I:1:no:3' on page 2 undefined on input line 106.
+
+
+[2]
+
+LaTeX Warning: Hyper reference `fac:I:1:no:1:axiom:II' on page 3 undefined on input line 112.
+
+
+LaTeX Warning: Hyper reference `fac:I:1:no:1:axiom:I' on page 3 undefined on input line 114.
+
+
+LaTeX Warning: Hyper reference `fac:I:1:no:1:axiom:I' on page 3 undefined on input line 116.
+
+) (./components/002_I_1_3_construction_of_sheaves.tex
+
+LaTeX Warning: Hyper reference `fac:I:1:no:3:item:a' on page 3 undefined on input line 17.
+
+
+LaTeX Warning: Hyper reference `fac:I:1:no:3:item:b' on page 3 undefined on input line 17.
+
+
+LaTeX Warning: Hyper reference `fac:I:1:no:1:axiom:I' on page 3 undefined on input line 17.
+
+
+LaTeX Warning: Hyper reference `fac:I:1:no:1:axiom:II' on page 3 undefined on input line 17.
+
+
+LaTeX Warning: Reference `fac:footnote:inj-surj' on page 3 undefined on input line 36.
+
+
+[3]
+
+LaTeX Warning: Hyper reference `fac:I:1:no:2' on page 4 undefined on input line 50.
+
+
+LaTeX Warning: Hyper reference `fac:I:1:no:3:prop:3' on page 4 undefined on input line 52.
+
+
+LaTeX Warning: Hyper reference `fac:I:1:no:3:prop:1' on page 4 undefined on input line 52.
+
+
+LaTeX Warning: Hyper reference `fac:I:1:no:3:prop:2' on page 4 undefined on input line 52.
+
+
+LaTeX Warning: Hyper reference `fac:I:1:no:3:prop:1' on page 4 undefined on input line 54.
+
+
+LaTeX Warning: Hyper reference `fac:I:1:no:3:prop:2' on page 4 undefined on input line 54.
+
+) (./components/003_I_1_4_gluing_of_sheaves.tex
+
+LaTeX Warning: Hyper reference `fac:I:1:no:3' on page 4 undefined on input line 19.
+
+) (./components/004_I_1_5_extension_and_restriction.tex
+[4]
+
+LaTeX Warning: Hyper reference `fac:I:1:no:5:prop:5' on page 5 undefined on input line 27.
+
+
+LaTeX Warning: Hyper reference `fac:I:1:no:3' on page 5 undefined on input line 27.
+
+) (./components/005_I_1_6_sheaves_of_rings_and_modules.tex
+
+LaTeX Warning: Hyper reference `fac:I:1:no:1' on page 5 undefined on input line 9.
+
+
+LaTeX Warning: Hyper reference `fac:I:1:no:1:axiom:I' on page 5 undefined on input line 9.
+
+
+LaTeX Warning: Hyper reference `fac:I:1:no:1' on page 5 undefined on input line 11.
+
+
+LaTeX Warning: Hyper reference `fac:I:1:no:3' on page 5 undefined on input line 13.
+
+) (./components/006_I_1_7_subsheaf_and_quotient_sheaf.tex
+[5]
+
+LaTeX Warning: Hyper reference `fac:I:1:no:7:item:b' on page 6 undefined on input line 16.
+
+
+LaTeX Warning: Hyper reference `fac:I:1:no:3' on page 6 undefined on input line 24.
+
+
+LaTeX Warning: Hyper reference `fac:I:3:no:24' on page 6 undefined on input line 36.
+
+) (./components/007_I_1_8_homomorphisms.tex
+
+LaTeX Warning: Hyper reference `fac:I:1:no:8:prop:7' on page 6 undefined on input line 17.
+
+
+LaTeX Warning: Hyper reference `fac:I:1:no:6' on page 6 undefined on input line 26.
+
+) (./components/008_I_1_9_direct_sum.tex
+[6]) (./components/009_I_1_10_tensor_product.tex
+
+LaTeX Warning: Hyper reference `fac:I:1:no:6' on page 7 undefined on input line 21.
+
+
+[7]) (./components/010_I_1_11_and_I_2_12_definitions.tex
+
+LaTeX Warning: Hyper reference `fac:I:2:no:14' on page 8 undefined on input line 17.
+
+
+LaTeX Warning: Hyper reference `fac:I:2:no:16' on page 8 undefined on input line 54.
+
+
+LaTeX Warning: Hyper reference `fac:I:1:no:4' on page 8 undefined on input line 60.
+
+
+[8]
+
+LaTeX Warning: Hyper reference `fac:I:2:no:12:def:1' on page 9 undefined on input line 88.
+
+
+LaTeX Warning: Hyper reference `fac:I:2:no:12:def:2' on page 9 undefined on input line 88.
+
+
+LaTeX Warning: Hyper reference `fac:I:2:no:12:def:1' on page 9 undefined on input line 93.
+
+
+LaTeX Warning: Hyper reference `fac:I:2:no:12:def:2:item:b' on page 9 undefined on input line 98.
+
+
+LaTeX Warning: Hyper reference `fac:I:2:no:12:def:2' on page 9 undefined on input line 98.
+
+) (./components/011_I_2_13_main_properties.tex
+
+LaTeX Warning: Hyper reference `fac:I:2:no:12:def:2:item:b' on page 9 undefined on input line 14.
+
+
+LaTeX Warning: Hyper reference `fac:I:2:no:12:prop:3' on page 9 undefined on input line 14.
+
+
+LaTeX Warning: Hyper reference `fac:I:2:no:12:def:2:item:b' on page 9 undefined on input line 16.
+
+
+LaTeX Warning: Hyper reference `fac:I:2:no:12:def:2' on page 9 undefined on input line 16.
+
+
+LaTeX Warning: Hyper reference `fac:I:2:no:12:def:2:item:b' on page 9 undefined on input line 31.
+
+
+[9]
+
+LaTeX Warning: Hyper reference `fac:I:2:no:12:prop:3' on page 10 undefined on input line 39.
+
+
+LaTeX Warning: Hyper reference `fac:I:2:no:13:thm:1' on page 10 undefined on input line 39.
+
+
+LaTeX Warning: Hyper reference `fac:I:2:no:12:prop:3' on page 10 undefined on input line 51.
+
+) (./components/012_I_2_14_operations_on_coherent_sheaves.tex
+
+LaTeX Warning: Hyper reference `fac:I:2:no:12:prop:2' on page 10 undefined on input line 14.
+
+
+LaTeX Warning: Hyper reference `fac:I:2:no:13:thm:1:cor' on page 10 undefined on input line 16.
+
+
+LaTeX Warning: Hyper reference `fac:I:2:no:13:thm:2' on page 10 undefined on input line 16.
+
+
+LaTeX Warning: Hyper reference `fac:I:1:no:11' on page 10 undefined on input line 27.
+
+
+[10]
+
+LaTeX Warning: Hyper reference `fac:I:2:no:12:prop:2' on page 11 undefined on input line 40.
+
+
+LaTeX Warning: Hyper reference `fac:I:2:no:14:prop:5' on page 11 undefined on input line 42.
+
+
+LaTeX Warning: Hyper reference `fac:I:2:no:13:thm:2' on page 11 undefined on input line 48.
+
+) (./components/013_I_2_15_coherent_sheaves_of_rings.tex
+
+LaTeX Warning: Hyper reference `fac:I:2:no:12:def:2:item:b' on page 11 undefined on input line 10.
+
+
+LaTeX Warning: Hyper reference `fac:I:2:no:12:def:2' on page 11 undefined on input line 10.
+
+
+LaTeX Warning: Hyper reference `fac:II:2:no:37' on page 11 undefined on input line 17.
+
+
+LaTeX Warning: Hyper reference `fac:II:2:no:37:prop:1' on page 11 undefined on input line 17.
+
+
+LaTeX Warning: Hyper reference `fac:I:2:no:12:prop:2' on page 11 undefined on input line 24.
+
+
+LaTeX Warning: Hyper reference `fac:I:2:no:13:thm:2' on page 11 undefined on input line 24.
+
+
+LaTeX Warning: Hyper reference `fac:I:2:no:12:prop:3' on page 11 undefined on input line 29.
+
+
+LaTeX Warning: Hyper reference `fac:I:2:no:14:prop:5' on page 11 undefined on input line 41.
+
+
+LaTeX Warning: Hyper reference `fac:I:2:no:14:prop:6' on page 11 undefined on input line 41.
+
+
+LaTeX Warning: Hyper reference `fac:I:2:no:13:thm:2' on page 11 undefined on input line 41.
+
+) (./components/014_I_2_16_change_of_rings.tex
+
+LaTeX Warning: Hyper reference `fac:I:2:no:13:thm:2' on page 11 undefined on input line 18.
+
+) (./components/015_I_2_17_extension_and_restriction.tex
+[11]
+
+LaTeX Warning: Hyper reference `fac:I:1:no:5' on page 12 undefined on input line 9.
+
+
+LaTeX Warning: Hyper reference `fac:I:2:no:17:prop:10:proof' on page 12 undefined on input line 17.
+
+) (./components/016_I_3_18_cochains_of_a_covering.tex) (./components/017_I_3_19_simplicial_operations.tex
+[12]) (./components/018_I_3_20_cochain_complexes.tex
+
+LaTeX Warning: Hyper reference `fac:I:3:no:19' on page 13 undefined on input line 10.
+
+
+LaTeX Warning: Hyper reference `fac:I:3:no:20:prop:1' on page 13 undefined on input line 39.
+
+
+Underfull \hbox (badness 1048) in paragraph at lines 50--59
+[]$\OML/cmm/m/it/10.95 h\OT1/cmr/m/n/10.95 ((\OML/cmm/m/it/10.95 i[]; []  ; i[]\OT1/cmr/m/n/10.95 )) = 0$ \T1/cmr/m/n/10.95 if two of the in-dices $\OML/cmm/m/it/10.95 i[]; []  ; i[]$ \T1/cmr/m/n/10.95 are equal, and $\OML/cmm/m/it/10.95 h\OT1/cmr/m/n/10.95 ((\OML/cmm/m/it/10.95 i[]; []  ; i[]\OT1/cmr/m/n/10.95 )) =
+
+LaTeX Warning: Hyper reference `fac:I:3:no:20:formula:homotopy' on page 13 undefined on input line 62.
+
+
+LaTeX Warning: Hyper reference `fac:I:3:no:20:prop:2' on page 13 undefined on input line 62.
+
+
+[13]) (./components/019_I_3_21_finer_coverings.tex
+Underfull \hbox (badness 1014) in paragraph at lines 31--33
+\T1/cmr/m/n/10.95 where $\OML/cmm/m/it/10.95 ^^Z[]$ \T1/cmr/m/n/10.95 de-notes the re-stric-tion ho-mo-mor-phism de-fined by the in-clu-sion of $\OML/cmm/m/it/10.95 U[]$ \T1/cmr/m/n/10.95 in
+
+LaTeX Warning: Hyper reference `fac:I:3:no:21:prop:3' on page 14 undefined on input line 38.
+
+) (./components/020_I_3_22_cohomology_groups_of_X.tex
+
+LaTeX Warning: Hyper reference `fac:I:3:no:21' on page 14 undefined on input line 15.
+
+
+[14]
+
+LaTeX Warning: Hyper reference `fac:I:3:no:20:prop:1' on page 15 undefined on input line 31.
+
+) (./components/021_I_3_23_homomorphisms_of_sheaves.tex) (./components/022_I_3_24_exact_sequence_general_case.tex
+[15]
+
+LaTeX Warning: Hyper reference `fac:I:3:no:21:prop:3' on page 16 undefined on input line 47.
+
+
+LaTeX Warning: Hyper reference `fac:I:3:no:24:prop:5' on page 16 undefined on input line 67.
+
+
+LaTeX Warning: Hyper reference `fac:I:3:no:24:lemma:1' on page 16 undefined on input line 77.
+
+
+LaTeX Warning: Hyper reference `fac:I:3:no:24:lemma:1' on page 16 undefined on input line 85.
+
+
+LaTeX Warning: Hyper reference `fac:I:3:no:24:proof:H1-injectivity' on page 16 undefined on input line 85.
+
+
+LaTeX Warning: Hyper reference `fac:I:3:no:24:prop:5' on page 16 undefined on input line 98.
+
+
+LaTeX Warning: Hyper reference `fac:I:3:no:24:prop:6' on page 16 undefined on input line 98.
+
+) (./components/023_I_3_25_exact_sequence_paracompact_case.tex
+
+LaTeX Warning: Hyper reference `fac:I:3:no:24:prop:6' on page 16 undefined on input line 10.
+
+
+LaTeX Warning: Hyper reference `fac:I:3:no:25:prop:7' on page 16 undefined on input line 19.
+
+
+LaTeX Warning: Hyper reference `fac:I:3:no:25:lemma:2' on page 16 undefined on input line 19.
+
+
+LaTeX Warning: Hyper reference `fac:I:3:no:24:lemma:1' on page 16 undefined on input line 19.
+
+
+[16]
+
+LaTeX Warning: Hyper reference `fac:I:3:no:25:lemma:2:item:c' on page 17 undefined on input line 36.
+
+
+LaTeX Warning: Hyper reference `fac:I:3:no:25:lemma:2:item:c' on page 17 undefined on input line 36.
+
+
+LaTeX Warning: Hyper reference `fac:I:3:no:25:lemma:2:item:a' on page 17 undefined on input line 36.
+
+
+LaTeX Warning: Hyper reference `fac:I:3:no:25:lemma:2:item:b' on page 17 undefined on input line 36.
+
+
+LaTeX Warning: Hyper reference `fac:I:3:no:25:lemma:2:item:b' on page 17 undefined on input line 45.
+
+
+LaTeX Warning: Hyper reference `fac:I:3:no:25:lemma:2:item:c' on page 17 undefined on input line 47.
+
+
+LaTeX Warning: Hyper reference `fac:I:3:no:25:prop:7:cor' on page 17 undefined on input line 65.
+
+
+LaTeX Warning: Hyper reference `fac:II:3:no:47' on page 17 undefined on input line 68.
+
+) (./components/024_I_3_26_cohomology_of_closed_subspace.tex
+
+LaTeX Warning: Hyper reference `fac:I:1:no:4' on page 17 undefined on input line 9.
+
+
+LaTeX Warning: Hyper reference `fac:I:3:no:26:prop:8' on page 17 undefined on input line 29.
+
+
+LaTeX Warning: Hyper reference `fac:I:1:no:5:prop:5' on page 17 undefined on input line 40.
+
+
+LaTeX Warning: Hyper reference `fac:I:1:no:5' on page 17 undefined on input line 40.
+
+
+LaTeX Warning: Hyper reference `fac:I:3:no:26:prop:8' on page 17 undefined on input line 43.
+
+) (./components/025_I_4_27_double_complexes.tex
+[17]
+
+LaTeX Warning: Hyper reference `fac:I:4:no:27:prop:1' on page 18 undefined on input line 58.
+
+) (./components/026_I_4_28_double_complex_from_two_coverings.tex
+
+LaTeX Warning: Hyper reference `fac:I:3:no:18' on page 18 undefined on input line 9.
+
+
+LaTeX Warning: Hyper reference `fac:I:3:no:18' on page 18 undefined on input line 17.
+
+
+[18]
+
+LaTeX Warning: Hyper reference `fac:I:4:no:27' on page 19 undefined on input line 56.
+
+
+LaTeX Warning: Hyper reference `fac:I:4:no:28:prop:2' on page 19 undefined on input line 88.
+
+) (./components/027_I_4_29_applications.tex
+
+LaTeX Warning: Hyper reference `fac:I:4:no:28' on page 19 undefined on input line 9.
+
+
+LaTeX Warning: Hyper reference `fac:I:4:no:27:prop:1' on page 19 undefined on input line 18.
+
+
+LaTeX Warning: Hyper reference `fac:I:4:no:28:prop:2' on page 19 undefined on input line 18.
+
+
+LaTeX Warning: Hyper reference `fac:I:4:no:29:prop:4' on page 19 undefined on input line 20.
+
+
+LaTeX Warning: Hyper reference `fac:I:4:no:29:lemma:1' on page 19 undefined on input line 20.
+
+
+LaTeX Warning: Hyper reference `fac:I:3:no:22' on page 19 undefined on input line 27.
+
+
+LaTeX Warning: Hyper reference `fac:I:3:no:21' on page 19 undefined on input line 35.
+
+
+LaTeX Warning: Hyper reference `fac:I:4:no:29:lemma:1' on page 19 undefined on input line 37.
+
+
+LaTeX Warning: Hyper reference `fac:I:4:no:29:prop:3' on page 19 undefined on input line 39.
+
+
+LaTeX Warning: Hyper reference `fac:I:4:no:29:prop:4' on page 19 undefined on input line 46.
+
+
+[19]
+
+LaTeX Warning: Hyper reference `fac:I:4:no:29:prop:3' on page 20 undefined on input line 79.
+
+
+LaTeX Warning: Hyper reference `fac:I:4:no:29:prop:5' on page 20 undefined on input line 81.
+
+
+LaTeX Warning: Hyper reference `fac:I:4:no:29:prop:4' on page 20 undefined on input line 81.
+
+
+LaTeX Warning: Hyper reference `fac:I:4:no:29:prop:5' on page 20 undefined on input line 95.
+
+
+LaTeX Warning: Hyper reference `fac:I:4:no:29:thm:1' on page 20 undefined on input line 101.
+
+
+LaTeX Warning: Hyper reference `fac:I:4:no:29:thm:1' on page 20 undefined on input line 106.
+
+
+LaTeX Warning: Hyper reference `fac:I:4:no:29:thm:1:item:b' on page 20 undefined on input line 106.
+
+
+LaTeX Warning: Hyper reference `fac:I:4:no:29:thm:1' on page 20 undefined on input line 110.
+
+) (./components/028_II_1_30_spaces_condition_A.tex
+[20]
+
+LaTeX Warning: Hyper reference `fac:II:1:no:30:condition:A' on page 21 undefined on input line 21.
+
+
+LaTeX Warning: Hyper reference `fac:II:1:no:30:condition:A' on page 21 undefined on input line 38.
+
+
+LaTeX Warning: Hyper reference `fac:II:1:no:30:condition:A' on page 21 undefined on input line 38.
+
+
+LaTeX Warning: Hyper reference `fac:II:1:no:34' on page 21 undefined on input line 38.
+
+
+LaTeX Warning: Hyper reference `fac:II:1:no:30:condition:A' on page 21 undefined on input line 43.
+
+
+LaTeX Warning: Hyper reference `fac:II:1:no:30:condition:A' on page 21 undefined on input line 44.
+
+
+LaTeX Warning: Hyper reference `fac:II:1:no:30:condition:A' on page 21 undefined on input line 45.
+
+
+LaTeX Warning: Hyper reference `fac:II:1:no:30:condition:A' on page 21 undefined on input line 45.
+
+
+LaTeX Warning: Hyper reference `fac:II:1:no:30:condition:A-prime' on page 21 undefined on input line 48.
+
+
+LaTeX Warning: Hyper reference `fac:II:1:no:30:prop:1:item:a' on page 21 undefined on input line 48.
+
+
+LaTeX Warning: Hyper reference `fac:II:1:no:30:condition:A' on page 21 undefined on input line 52.
+
+
+LaTeX Warning: Hyper reference `fac:II:1:no:30:prop:1:item:b' on page 21 undefined on input line 54.
+
+
+LaTeX Warning: Hyper reference `fac:II:1:no:30:prop:1:item:c' on page 21 undefined on input line 58.
+
+
+LaTeX Warning: Hyper reference `fac:II:1:no:30:condition:A' on page 21 undefined on input line 58.
+
+
+LaTeX Warning: Hyper reference `fac:II:1:no:30:prop:1:item:c' on page 21 undefined on input line 60.
+
+
+LaTeX Warning: Hyper reference `fac:II:1:no:30:condition:A' on page 21 undefined on input line 66.
+
+
+LaTeX Warning: Hyper reference `fac:II:1:no:30:condition:A' on page 21 undefined on input line 68.
+
+
+LaTeX Warning: Hyper reference `fac:II:1:no:30:irreducible-open-properties' on page 21 undefined on input line 77.
+
+) (./components/029_II_1_31_locally_closed_affine_subsets.tex
+
+LaTeX Warning: Hyper reference `fac:II:1:no:30:condition:A' on page 21 undefined on input line 12.
+
+
+LaTeX Warning: Hyper reference `fac:II:1:no:30' on page 21 undefined on input line 12.
+
+
+[21]
+
+LaTeX Warning: Hyper reference `fac:I:1:no:3' on page 22 undefined on input line 19.
+
+) (./components/030_II_1_32_regular_maps.tex
+[22]) (./components/031_II_1_33_products.tex
+
+LaTeX Warning: Hyper reference `fac:II:1:no:32:prop:5' on page 23 undefined on input line 10.
+
+
+LaTeX Warning: Hyper reference `fac:II:1:no:33:prop:6' on page 23 undefined on input line 15.
+
+
+LaTeX Warning: Hyper reference `fac:II:1:no:33:prop:6' on page 23 undefined on input line 17.
+
+) (./components/032_II_1_34_algebraic_variety_structure.tex
+
+LaTeX Warning: Hyper reference `fac:II:1:no:34:axiom:VA-I' on page 23 undefined on input line 21.
+
+
+LaTeX Warning: Hyper reference `fac:II:1:no:31' on page 23 undefined on input line 24.
+
+
+LaTeX Warning: Hyper reference `fac:II:1:no:34:axiom:VA-I' on page 23 undefined on input line 26.
+
+
+LaTeX Warning: Hyper reference `fac:II:1:no:34:axiom:VA-I' on page 23 undefined on input line 26.
+
+
+LaTeX Warning: Hyper reference `fac:II:1:no:30:prop:1' on page 23 undefined on input line 26.
+
+
+LaTeX Warning: Hyper reference `fac:II:1:no:30:condition:A' on page 23 undefined on input line 26.
+
+
+[23]
+
+LaTeX Warning: Hyper reference `fac:II:1:no:34:axiom:VA-I' on page 24 undefined on input line 40.
+
+
+LaTeX Warning: Hyper reference `fac:II:1:no:34:axiom:VA-I' on page 24 undefined on input line 40.
+
+
+LaTeX Warning: Hyper reference `fac:II:1:no:33:cor:prop:7' on page 24 undefined on input line 45.
+
+
+LaTeX Warning: Hyper reference `fac:II:1:no:34:prop:8:item:a' on page 24 undefined on input line 45.
+
+
+LaTeX Warning: Hyper reference `fac:II:1:no:34:prop:8:item:b' on page 24 undefined on input line 45.
+
+
+LaTeX Warning: Hyper reference `fac:II:1:no:34:prop:8' on page 24 undefined on input line 45.
+
+
+LaTeX Warning: Hyper reference `fac:II:1:no:34:cor:prop:8' on page 24 undefined on input line 47.
+
+
+LaTeX Warning: Hyper reference `fac:II:1:no:34:axiom:VA-II' on page 24 undefined on input line 47.
+
+
+LaTeX Warning: Hyper reference `fac:II:1:no:34:prop:8' on page 24 undefined on input line 52.
+
+
+LaTeX Warning: Hyper reference `fac:II:1:no:34:axiom:VA-II' on page 24 undefined on input line 52.
+
+
+LaTeX Warning: Hyper reference `fac:II:1:no:34:axiom:VA-II' on page 24 undefined on input line 56.
+
+
+LaTeX Warning: Hyper reference `fac:II:1:no:31' on page 24 undefined on input line 64.
+
+
+LaTeX Warning: Hyper reference `fac:III:1:no:51' on page 24 undefined on input line 64.
+
+
+LaTeX Warning: Hyper reference `fac:II:1:no:34:axiom:VA-II' on page 24 undefined on input line 67.
+
+
+LaTeX Warning: Hyper reference `fac:II:1:no:34:axiom:VA-II' on page 24 undefined on input line 69.
+
+
+LaTeX Warning: Hyper reference `fac:II:1:no:34:axiom:VA-I' on page 24 undefined on input line 69.
+
+) (./components/033_II_1_35_regular_maps_induced_structures_products.tex
+
+LaTeX Warning: Hyper reference `fac:II:1:no:32' on page 24 undefined on input line 18.
+
+
+LaTeX Warning: Hyper reference `fac:II:1:no:34:axiom:VA-I' on page 24 undefined on input line 22.
+
+
+LaTeX Warning: Hyper reference `fac:II:1:no:34:axiom:VA-II' on page 24 undefined on input line 24.
+
+
+LaTeX Warning: Hyper reference `fac:II:1:no:34:axiom:VA-II-prime' on page 24 undefined on input line 24.
+
+
+[24]
+
+LaTeX Warning: Hyper reference `fac:II:1:no:34:axiom:VA-II-prime' on page 25 undefined on input line 26.
+
+
+LaTeX Warning: Hyper reference `fac:II:1:no:34' on page 25 undefined on input line 28.
+
+
+LaTeX Warning: Hyper reference `fac:II:1:no:33:prop:6' on page 25 undefined on input line 30.
+
+
+LaTeX Warning: Hyper reference `fac:II:1:no:33:prop:7' on page 25 undefined on input line 30.
+
+) (./components/034_II_1_36_rational_function_field.tex
+
+LaTeX Warning: Hyper reference `fac:II:1:no:36:lemma:2' on page 25 undefined on input line 46.
+
+
+LaTeX Warning: Hyper reference `fac:II:1:no:31:cor:prop:4' on page 25 undefined on input line 48.
+
+
+[25]
+
+LaTeX Warning: Hyper reference `fac:II:1:no:36:lemma:1' on page 26 undefined on input line 50.
+
+) (./components/035_II_2_37_sheaf_of_local_rings.tex
+
+LaTeX Warning: Hyper reference `fac:II:1:no:31' on page 26 undefined on input line 11.
+
+
+LaTeX Warning: Hyper reference `fac:I:2:no:15' on page 26 undefined on input line 14.
+
+
+LaTeX Warning: Hyper reference `fac:II:1:no:31:prop:4' on page 26 undefined on input line 30.
+
+
+LaTeX Warning: Hyper reference `fac:II:2:no:37:lemma:1' on page 26 undefined on input line 32.
+
+
+LaTeX Warning: Hyper reference `fac:I:2:no:15:prop:8' on page 26 undefined on input line 32.
+
+
+LaTeX Warning: Hyper reference `fac:II:2:no:37:lemma:1' on page 26 undefined on input line 34.
+
+
+LaTeX Warning: Hyper reference `fac:II:2:no:37:lemma:2' on page 26 undefined on input line 39.
+
+
+LaTeX Warning: Hyper reference `fac:I:2:no:16:thm:3' on page 26 undefined on input line 39.
+
+
+LaTeX Warning: Hyper reference `fac:II:1:no:31' on page 26 undefined on input line 39.
+
+
+LaTeX Warning: Hyper reference `fac:I:2:no:17:prop:11:cor' on page 26 undefined on input line 39.
+
+
+LaTeX Warning: Hyper reference `fac:II:2:no:37:prop:1' on page 26 undefined on input line 42.
+
+) (./components/036_II_2_38_coherent_algebraic_sheaves.tex
+
+LaTeX Warning: Hyper reference `fac:I:1:no:6' on page 26 undefined on input line 9.
+
+
+[26]
+
+LaTeX Warning: Hyper reference `fac:I:3:no:23' on page 27 undefined on input line 13.
+
+
+LaTeX Warning: Hyper reference `fac:I:2:no:12' on page 27 undefined on input line 16.
+
+
+LaTeX Warning: Hyper reference `fac:I:2:no:15:prop:7' on page 27 undefined on input line 16.
+
+
+LaTeX Warning: Hyper reference `fac:II:2:no:37:prop:1' on page 27 undefined on input line 16.
+
+
+LaTeX Warning: Hyper reference `fac:II:4:no:48' on page 27 undefined on input line 19.
+
+
+LaTeX Warning: Hyper reference `fac:III:2:no:57' on page 27 undefined on input line 19.
+
+) (./components/037_II_2_39_ideal_sheaf_closed_subvariety.tex
+
+LaTeX Warning: Hyper reference `fac:II:2:no:39:prop:2' on page 27 undefined on input line 9.
+
+
+LaTeX Warning: Hyper reference `fac:II:2:no:37:lemma:2' on page 27 undefined on input line 9.
+
+
+LaTeX Warning: Hyper reference `fac:II:2:no:37:lemma:2' on page 27 undefined on input line 14.
+
+
+LaTeX Warning: Hyper reference `fac:I:2:no:15:prop:8' on page 27 undefined on input line 14.
+
+
+LaTeX Warning: Hyper reference `fac:II:2:no:37:prop:1' on page 27 undefined on input line 14.
+
+
+LaTeX Warning: Hyper reference `fac:I:1:no:5' on page 27 undefined on input line 16.
+
+
+LaTeX Warning: Hyper reference `fac:I:2:no:17:prop:11' on page 27 undefined on input line 26.
+
+
+LaTeX Warning: Hyper reference `fac:I:2:no:16:thm:3' on page 27 undefined on input line 26.
+
+
+LaTeX Warning: Hyper reference `fac:I:2:no:16:thm:3' on page 27 undefined on input line 26.
+
+
+LaTeX Warning: Hyper reference `fac:I:2:no:17:prop:11' on page 27 undefined on input line 26.
+
+
+LaTeX Warning: Hyper reference `fac:I:3:no:26:prop:8' on page 27 undefined on input line 28.
+
+) (./components/038_II_2_40_sheaves_of_fractional_ideals.tex
+
+LaTeX Warning: Hyper reference `fac:II:1:no:36' on page 27 undefined on input line 9.
+
+
+[27]
+
+LaTeX Warning: Hyper reference `fac:I:2:no:12:def:2:item:b' on page 28 undefined on input line 14.
+
+
+LaTeX Warning: Hyper reference `fac:I:2:no:12:def:2' on page 28 undefined on input line 14.
+
+) (./components/039_II_2_41_sheaf_associated_fiber_space.tex
+
+LaTeX Warning: Hyper reference `fac:II:2:no:41:formula:Betti-sum' on page 28 undefined on input line 24.
+
+
+LaTeX Warning: Hyper reference `fac:III:3:no:66' on page 28 undefined on input line 24.
+
+) (./components/040_II_3_42_affine_varieties.tex
+
+LaTeX Warning: Hyper reference `fac:II:1:no:35' on page 28 undefined on input line 21.
+
+
+[28]
+
+LaTeX Warning: Hyper reference `fac:II:3:no:42:prop:2' on page 29 undefined on input line 41.
+
+
+LaTeX Warning: Hyper reference `fac:II:3:no:42:prop:3' on page 29 undefined on input line 41.
+
+
+LaTeX Warning: Hyper reference `fac:II:3:no:42:prop:1' on page 29 undefined on input line 46.
+
+) (./components/041_II_3_43_preliminary_irreducible_varieties.tex
+
+LaTeX Warning: Hyper reference `fac:II:3:no:44' on page 29 undefined on input line 18.
+
+
+LaTeX Warning: Hyper reference `fac:II:1:no:36' on page 29 undefined on input line 20.
+
+
+LaTeX Warning: Hyper reference `fac:II:3:no:42:thm:1' on page 29 undefined on input line 29.
+
+
+LaTeX Warning: Hyper reference `fac:II:3:no:43:prop:4' on page 29 undefined on input line 29.
+
+
+LaTeX Warning: Hyper reference `fac:II:3:no:43:prop:4' on page 29 undefined on input line 35.
+
+
+[29]
+
+LaTeX Warning: Hyper reference `fac:II:3:no:43:prop:6:proof:denominator-clearing' on page 30 undefined on input line 62.
+
+) (./components/042_II_3_44_vanishing_cohomology_groups.tex
+
+LaTeX Warning: Hyper reference `fac:II:3:no:43:prop:5' on page 30 undefined on input line 16.
+
+
+LaTeX Warning: Hyper reference `fac:II:3:no:43:prop:6' on page 30 undefined on input line 20.
+
+
+[30]
+
+LaTeX Warning: Hyper reference `fac:II:3:no:42:prop:3' on page 31 undefined on input line 64.
+
+
+LaTeX Warning: Hyper reference `fac:II:3:no:44:prop:7' on page 31 undefined on input line 64.
+
+
+LaTeX Warning: Hyper reference `fac:II:3:no:44:prop:7:cor:1' on page 31 undefined on input line 71.
+
+
+LaTeX Warning: Hyper reference `fac:I:3:no:24:cor:2' on page 31 undefined on input line 71.
+
+
+LaTeX Warning: Hyper reference `fac:II:3:no:44:prop:7:cor:2' on page 31 undefined on input line 82.
+
+
+LaTeX Warning: Hyper reference `fac:II:3:no:43:prop:4' on page 31 undefined on input line 82.
+
+) (./components/043_II_3_45_global_sections_affine_variety.tex
+
+LaTeX Warning: Hyper reference `fac:II:2:no:39' on page 31 undefined on input line 12.
+
+
+LaTeX Warning: Hyper reference `fac:II:3:no:42:prop:3' on page 31 undefined on input line 14.
+
+
+LaTeX Warning: Hyper reference `fac:II:3:no:45:lemma:1' on page 31 undefined on input line 18.
+
+
+LaTeX Warning: Hyper reference `fac:II:3:no:42:prop:2' on page 31 undefined on input line 24.
+
+
+LaTeX Warning: Hyper reference `fac:II:3:no:44:prop:7:cor:2' on page 31 undefined on input line 24.
+
+
+LaTeX Warning: Hyper reference `fac:II:3:no:43:prop:5' on page 31 undefined on input line 28.
+
+
+LaTeX Warning: Hyper reference `fac:II:3:no:43:prop:6' on page 31 undefined on input line 31.
+
+
+LaTeX Warning: Hyper reference `fac:II:3:no:45:thm:2' on page 31 undefined on input line 35.
+
+
+LaTeX Warning: Hyper reference `fac:II:3:no:45:thm:2' on page 31 undefined on input line 40.
+
+
+LaTeX Warning: Hyper reference `fac:I:2:no:12:prop:1' on page 31 undefined on input line 40.
+
+
+[31]
+
+LaTeX Warning: Hyper reference `fac:II:3:no:45:thm:2' on page 32 undefined on input line 51.
+
+
+LaTeX Warning: Hyper reference `fac:II:3:no:45:thm:2:cor:1' on page 32 undefined on input line 55.
+
+
+LaTeX Warning: Hyper reference `fac:II:3:no:44:prop:7:cor:2' on page 32 undefined on input line 57.
+
+) (./components/044_II_3_46_affine_cohomology_coherent_sheaf.tex
+
+LaTeX Warning: Hyper reference `fac:II:3:no:44:prop:7' on page 32 undefined on input line 8.
+
+
+LaTeX Warning: Hyper reference `fac:II:3:no:45:thm:2:cor:1' on page 32 undefined on input line 14.
+
+
+LaTeX Warning: Hyper reference `fac:II:3:no:44:prop:7:cor:2' on page 32 undefined on input line 24.
+
+
+LaTeX Warning: Hyper reference `fac:II:3:no:44:prop:7' on page 32 undefined on input line 31.
+
+
+LaTeX Warning: Hyper reference `fac:II:3:no:44:prop:7:cor:3' on page 32 undefined on input line 35.
+
+
+LaTeX Warning: Hyper reference `fac:II:3:no:46:thm:3' on page 32 undefined on input line 45.
+
+
+LaTeX Warning: Hyper reference `fac:II:3:no:46:thm:3:cor:1' on page 32 undefined on input line 54.
+
+) (./components/045_II_3_47_affine_open_coverings.tex
+
+LaTeX Warning: Hyper reference `fac:II:3:no:42:prop:3' on page 32 undefined on input line 18.
+
+
+LaTeX Warning: Hyper reference `fac:II:3:no:42:prop:1' on page 32 undefined on input line 23.
+
+
+LaTeX Warning: Hyper reference `fac:II:3:no:46:thm:3' on page 32 undefined on input line 23.
+
+
+LaTeX Warning: Hyper reference `fac:I:4:no:29:prop:5' on page 32 undefined on input line 25.
+
+
+LaTeX Warning: Hyper reference `fac:II:3:no:46:thm:3' on page 32 undefined on input line 29.
+
+
+[32]
+
+LaTeX Warning: Hyper reference `fac:II:3:no:42:thm:1:cor' on page 33 undefined on input line 41.
+
+
+LaTeX Warning: Hyper reference `fac:II:3:no:42:prop:1' on page 33 undefined on input line 45.
+
+
+LaTeX Warning: Hyper reference `fac:II:3:prop:8' on page 33 undefined on input line 45.
+
+
+LaTeX Warning: Hyper reference `fac:I:4:no:29:thm:1:item:a' on page 33 undefined on input line 47.
+
+
+LaTeX Warning: Hyper reference `fac:I:4:no:29:thm:1:item:b' on page 33 undefined on input line 47.
+
+
+LaTeX Warning: Hyper reference `fac:I:4:no:29:thm:1' on page 33 undefined on input line 47.
+
+
+LaTeX Warning: Hyper reference `fac:I:3:no:24' on page 33 undefined on input line 58.
+
+
+LaTeX Warning: Hyper reference `fac:II:3:no:46:thm:3:cor:2' on page 33 undefined on input line 64.
+
+
+LaTeX Warning: Hyper reference `fac:II:3:no:42:thm:1' on page 33 undefined on input line 73.
+
+
+LaTeX Warning: Hyper reference `fac:II:3:thm:5' on page 33 undefined on input line 73.
+
+) (./components/046_II_4_48_sheaf_associated_to_module.tex
+
+LaTeX Warning: Hyper reference `fac:II:3:no:44' on page 33 undefined on input line 16.
+
+
+LaTeX Warning: Hyper reference `fac:II:4:prop:1' on page 33 undefined on input line 55.
+
+
+LaTeX Warning: Hyper reference `fac:II:4:lemma:1' on page 33 undefined on input line 56.
+
+
+[33]) (./components/047_II_4_49_module_associated_to_sheaf.tex
+
+LaTeX Warning: Hyper reference `fac:II:3:no:45' on page 34 undefined on input line 23.
+
+
+LaTeX Warning: Hyper reference `fac:II:4:thm:1:a' on page 34 undefined on input line 42.
+
+
+LaTeX Warning: Hyper reference `fac:II:4:thm:1:a' on page 34 undefined on input line 70.
+
+
+LaTeX Warning: Hyper reference `fac:II:4:thm:1:a:proof' on page 34 undefined on input line 81.
+
+
+LaTeX Warning: Hyper reference `fac:II:4:thm:1:b' on page 34 undefined on input line 82.
+
+
+LaTeX Warning: Hyper reference `fac:II:4:thm:1:b' on page 34 undefined on input line 85.
+
+
+LaTeX Warning: Hyper reference `fac:II:4:thm:1:a' on page 34 undefined on input line 85.
+
+
+LaTeX Warning: Hyper reference `fac:III:3:no:65:prop:6' on page 34 undefined on input line 86.
+
+
+LaTeX Warning: Hyper reference `fac:III' on page 34 undefined on input line 89.
+
+) (./components/048_II_4_50_projective_modules_vector_fiber_spaces.tex
+[34]) (./components/049_III_1_51_projective_space_notation.tex
+[35]
+
+LaTeX Warning: Hyper reference `fac:II:2:no:39' on page 36 undefined on input line 93.
+
+) (./components/050_III_1_52_cohomology_projective_subvarieties.tex
+
+LaTeX Warning: Hyper reference `fac:II:3:thm:4' on page 36 undefined on input line 8.
+
+
+LaTeX Warning: Hyper reference `fac:III:1:no:51' on page 36 undefined on input line 9.
+
+
+LaTeX Warning: Hyper reference `fac:I:3:no:20:prop:2:cor' on page 36 undefined on input line 20.
+
+
+LaTeX Warning: Hyper reference `fac:III:1:prop:3' on page 36 undefined on input line 46.
+
+
+LaTeX Warning: Hyper reference `fac:II:1:no:36' on page 36 undefined on input line 64.
+
+
+[36]
+
+LaTeX Warning: Hyper reference `fac:III:1:prop:3' on page 37 undefined on input line 90.
+
+
+LaTeX Warning: Hyper reference `fac:I:3:no:26' on page 37 undefined on input line 92.
+
+
+LaTeX Warning: Hyper reference `fac:III:1:lemma:1' on page 37 undefined on input line 95.
+
+
+LaTeX Warning: Hyper reference `fac:III:1:lemma:2' on page 37 undefined on input line 104.
+
+
+LaTeX Warning: Hyper reference `fac:I:3:no:20:prop:2' on page 37 undefined on input line 113.
+
+) (./components/051_III_1_53_cohomology_irreducible_algebraic_curves.tex
+
+LaTeX Warning: Hyper reference `fac:III:1:lemma:3' on page 37 undefined on input line 54.
+
+
+LaTeX Warning: Hyper reference `fac:III:1:lemma:4' on page 37 undefined on input line 54.
+
+
+LaTeX Warning: Hyper reference `fac:III:1:prop:4' on page 37 undefined on input line 64.
+
+) (./components/052_III_2_54_operation_F_n.tex
+
+LaTeX Warning: Hyper reference `fac:III:1:no:51' on page 37 undefined on input line 18.
+
+
+LaTeX Warning: Hyper reference `fac:I:1:no:4:prop:4' on page 37 undefined on input line 27.
+
+
+[37]
+
+LaTeX Warning: Hyper reference `fac:III:2:no:54:construction:twist' on page 38 undefined on input line 43.
+
+
+LaTeX Warning: Hyper reference `fac:III:2:prop:1' on page 38 undefined on input line 77.
+
+) (./components/053_III_2_55_sections_of_F_n.tex
+
+LaTeX Warning: Hyper reference `fac:II:3:no:45:lemma:1' on page 38 undefined on input line 9.
+
+
+LaTeX Warning: Hyper reference `fac:II:3:no:45:thm:2:cor:1' on page 38 undefined on input line 22.
+
+
+LaTeX Warning: Hyper reference `fac:II:3:no:42:prop:2' on page 38 undefined on input line 25.
+
+
+LaTeX Warning: Hyper reference `fac:II:3:no:44:prop:7:cor:2' on page 38 undefined on input line 26.
+
+
+LaTeX Warning: Hyper reference `fac:II:3:no:43:prop:5' on page 38 undefined on input line 29.
+
+
+[38]
+
+LaTeX Warning: Hyper reference `fac:II:3:no:45:thm:2:cor:1' on page 39 undefined on input line 56.
+
+
+LaTeX Warning: Hyper reference `fac:III:2:no:55:theorem:1' on page 39 undefined on input line 60.
+
+
+LaTeX Warning: Hyper reference `fac:III:2:no:55:lemma:1' on page 39 undefined on input line 70.
+
+
+LaTeX Warning: Hyper reference `fac:III:2:no:55:formula:lemma2-local-extension' on page 39 undefined on input line 78.
+
+
+LaTeX Warning: Hyper reference `fac:II:3:no:43:prop:6' on page 39 undefined on input line 85.
+
+
+LaTeX Warning: Hyper reference `fac:III:2:no:55:formula:lemma2-compatibility' on page 39 undefined on input line 89.
+
+
+LaTeX Warning: Hyper reference `fac:III:2:no:55:theorem:1' on page 39 undefined on input line 102.
+
+) (./components/054_III_2_56_graded_modules.tex
+[39]) (./components/055_III_2_57_sheaf_associated_to_graded_module.tex
+
+LaTeX Warning: Hyper reference `fac:II:4' on page 40 undefined on input line 75.
+
+) (./components/056_III_2_58_first_properties_functor_A.tex
+
+LaTeX Warning: Hyper reference `fac:III:2:no:57:def:M-U' on page 40 undefined on input line 20.
+
+
+LaTeX Warning: Hyper reference `fac:II:4:lemma:1' on page 40 undefined on input line 25.
+
+
+[40]
+
+LaTeX Warning: Hyper reference `fac:III:2:no:54' on page 41 undefined on input line 45.
+
+
+LaTeX Warning: Hyper reference `fac:I:1:no:4:prop:4' on page 41 undefined on input line 46.
+
+
+LaTeX Warning: Hyper reference `fac:III:2:no:56:def:TF' on page 41 undefined on input line 66.
+
+
+LaTeX Warning: Hyper reference `fac:III:2:no:56:def:TF' on page 41 undefined on input line 72.
+
+
+LaTeX Warning: Hyper reference `fac:III:2:no:58:prop:3' on page 41 undefined on input line 75.
+
+
+LaTeX Warning: Hyper reference `fac:III:2:no:58:prop:3' on page 41 undefined on input line 82.
+
+
+LaTeX Warning: Hyper reference `fac:III:2:no:58:prop:4' on page 41 undefined on input line 86.
+
+
+LaTeX Warning: Hyper reference `fac:III:2:no:56:def:TF' on page 41 undefined on input line 92.
+
+
+LaTeX Warning: Hyper reference `fac:III:2:no:58:prop:3' on page 41 undefined on input line 105.
+
+
+LaTeX Warning: Hyper reference `fac:III:2:no:58:prop:5' on page 41 undefined on input line 106.
+
+
+LaTeX Warning: Hyper reference `fac:III:2:no:56:def:TF' on page 41 undefined on input line 112.
+
+) (./components/057_III_2_59_graded_module_associated_to_algebraic_sheaf.tex
+
+LaTeX Warning: Hyper reference `fac:III:2:no:54' on page 41 undefined on input line 21.
+
+
+LaTeX Warning: Hyper reference `fac:III:2:no:54' on page 41 undefined on input line 26.
+
+
+[41]
+
+LaTeX Warning: Hyper reference `fac:III:2:no:58:prop:4' on page 42 undefined on input line 58.
+
+
+LaTeX Warning: Hyper reference `fac:III:3:no:65' on page 42 undefined on input line 106.
+
+
+LaTeX Warning: Hyper reference `fac:III:2:no:56:def:C-morphism' on page 42 undefined on input line 110.
+
+
+LaTeX Warning: Hyper reference `fac:III:2:no:56:def:TF' on page 42 undefined on input line 111.
+
+) (./components/058_III_2_60_coherent_algebraic_sheaves.tex
+
+LaTeX Warning: Hyper reference `fac:III:2:no:56:def:TF' on page 42 undefined on input line 16.
+
+
+LaTeX Warning: Hyper reference `fac:III:2:no:59:def:beta' on page 42 undefined on input line 16.
+
+
+LaTeX Warning: Hyper reference `fac:III:2:no:56:def:TF' on page 42 undefined on input line 23.
+
+
+LaTeX Warning: Hyper reference `fac:III:2:no:56:def:TF' on page 42 undefined on input line 35.
+
+
+LaTeX Warning: Hyper reference `fac:III:2:no:55:corollary' on page 42 undefined on input line 37.
+
+
+LaTeX Warning: Hyper reference `fac:III:2:no:60:prop:9' on page 42 undefined on input line 45.
+
+
+LaTeX Warning: Hyper reference `fac:III:2:no:60:prop:9' on page 42 undefined on input line 49.
+
+
+LaTeX Warning: Hyper reference `fac:III:2:no:56:def:TF' on page 42 undefined on input line 50.
+
+
+[42]
+
+LaTeX Warning: Hyper reference `fac:III:2:no:60:prop:9' on page 43 undefined on input line 79.
+
+) (./components/059_III_3_61_complexes_Ck_and_C.tex
+
+LaTeX Warning: Hyper reference `fac:III:1:no:51' on page 43 undefined on input line 17.
+
+
+LaTeX Warning: Hyper reference `fac:III:2:no:56' on page 43 undefined on input line 18.
+
+
+[43]
+
+LaTeX Warning: Hyper reference `fac:III:4:no:69' on page 44 undefined on input line 124.
+
+) (./components/060_III_3_62_computation_Hk_for_modules.tex
+
+LaTeX Warning: Hyper reference `fac:III:3:no:62:prop:1' on page 44 undefined on input line 60.
+
+
+LaTeX Warning: Hyper reference `fac:III:3:no:62:prop:1' on page 44 undefined on input line 80.
+
+
+LaTeX Warning: Hyper reference `fac:III:3:no:62:prop:2:item:a' on page 44 undefined on input line 81.
+
+
+LaTeX Warning: Hyper reference `fac:III:3:no:62:prop:2:item:b' on page 44 undefined on input line 82.
+
+
+[44]
+
+LaTeX Warning: Hyper reference `fac:III:3:no:62:prop:2:item:c' on page 45 undefined on input line 95.
+
+
+LaTeX Warning: Hyper reference `fac:III:3:no:62:prop:2:item:c' on page 45 undefined on input line 99.
+
+
+LaTeX Warning: Hyper reference `fac:III:3:no:62:prop:2:item:a' on page 45 undefined on input line 126.
+
+
+LaTeX Warning: Hyper reference `fac:III:3:no:62:prop:2:item:b' on page 45 undefined on input line 127.
+
+
+LaTeX Warning: Hyper reference `fac:III:3:no:62:prop:2' on page 45 undefined on input line 128.
+
+
+LaTeX Warning: Hyper reference `fac:III:3:no:62:cor:1' on page 45 undefined on input line 129.
+
+
+LaTeX Warning: Hyper reference `fac:III:3:no:62:prop:2:item:a' on page 45 undefined on input line 144.
+
+
+LaTeX Warning: Hyper reference `fac:III:3:no:62:cor:1' on page 45 undefined on input line 147.
+
+
+LaTeX Warning: Hyper reference `fac:III:3:no:62:cor:2' on page 45 undefined on input line 148.
+
+) (./components/061_III_3_63_general_properties_Hq_M.tex
+
+LaTeX Warning: Hyper reference `fac:III:2:no:56:def:TF' on page 45 undefined on input line 12.
+
+
+LaTeX Warning: Hyper reference `fac:III:2:no:56:def:TF' on page 45 undefined on input line 13.
+
+
+LaTeX Warning: Hyper reference `fac:III:3:no:63:prop:3' on page 45 undefined on input line 41.
+
+
+LaTeX Warning: Hyper reference `fac:III:3:no:62:cor:2' on page 45 undefined on input line 45.
+
+
+LaTeX Warning: Hyper reference `fac:III:3:no:62:cor:3' on page 45 undefined on input line 46.
+
+
+LaTeX Warning: Hyper reference `fac:III:3:no:62:prop:2' on page 45 undefined on input line 47.
+
+
+LaTeX Warning: Hyper reference `fac:III:3:no:63:prop:3' on page 45 undefined on input line 58.
+
+
+[45]
+
+LaTeX Warning: Hyper reference `fac:III:3:no:63:prop:3:item:a' on page 46 undefined on input line 72.
+
+
+LaTeX Warning: Hyper reference `fac:III:3:no:63:prop:3:item:b' on page 46 undefined on input line 73.
+
+
+LaTeX Warning: Hyper reference `fac:III:3:no:63:prop:3' on page 46 undefined on input line 96.
+
+) (./components/062_III_3_64_comparison_cohomology_groups.tex
+
+LaTeX Warning: Hyper reference `fac:III:2:no:57' on page 46 undefined on input line 12.
+
+
+LaTeX Warning: Hyper reference `fac:III:2:no:57' on page 46 undefined on input line 20.
+
+
+LaTeX Warning: Hyper reference `fac:III:2:no:56:def:TF' on page 46 undefined on input line 37.
+
+
+LaTeX Warning: Hyper reference `fac:III:2:no:56:def:TF' on page 46 undefined on input line 38.
+
+
+LaTeX Warning: Hyper reference `fac:III:2:no:56:def:TF' on page 46 undefined on input line 43.
+
+
+LaTeX Warning: Hyper reference `fac:III:2:no:58:prop:3' on page 46 undefined on input line 49.
+
+
+LaTeX Warning: Hyper reference `fac:III:2:no:58:prop:5' on page 46 undefined on input line 50.
+
+
+LaTeX Warning: Hyper reference `fac:II:3:no:45:thm:2:cor:2' on page 46 undefined on input line 66.
+
+
+LaTeX Warning: Hyper reference `fac:III:3:no:64:prop:4' on page 46 undefined on input line 79.
+
+
+[46]
+
+LaTeX Warning: Hyper reference `fac:I:3:no:20:prop:2' on page 47 undefined on input line 118.
+
+
+LaTeX Warning: Hyper reference `fac:III:1:prop:2' on page 47 undefined on input line 120.
+
+
+Underfull \hbox (badness 1460) in paragraph at lines 116--122
+[]\T1/cmr/m/n/10.95 Indeed, we know that $\OML/cmm/m/it/10.95 H[]\OT1/cmr/m/n/10.95 (\U/euf/m/n/10.95 U\OML/cmm/m/it/10.95 ; \U/euf/m/n/10.95 A\OT1/cmr/m/n/10.95 (\OML/cmm/m/it/10.95 M\OT1/cmr/m/n/10.95 )) = \OML/cmm/m/it/10.95 H[]\OT1/cmr/m/n/10.95 (\U/euf/m/n/10.95 U\OML/cmm/m/it/10.95 ; \U/euf/m/n/10.95 A\OT1/cmr/m/n/10.95 (\OML/cmm/m/it/10.95 M\OT1/cmr/m/n/10.95 ))$ \T1/cmr/m/n/10.95 (no. 20, Propo-si-tion 2), and
+
+LaTeX Warning: Hyper reference `fac:III:2:no:56:def:TF' on page 47 undefined on input line 127.
+
+) (./components/063_III_3_65_applications.tex
+
+LaTeX Warning: Hyper reference `fac:III:2:no:56:def:TF' on page 47 undefined on input line 11.
+
+
+LaTeX Warning: Hyper reference `fac:III:2:no:56:def:TF' on page 47 undefined on input line 12.
+
+
+LaTeX Warning: Hyper reference `fac:III:2:no:59:def:alpha' on page 47 undefined on input line 15.
+
+
+LaTeX Warning: Hyper reference `fac:III:3:no:64:prop:4' on page 47 undefined on input line 20.
+
+
+LaTeX Warning: Hyper reference `fac:III:3:no:65:prop:5' on page 47 undefined on input line 22.
+
+
+LaTeX Warning: Hyper reference `fac:III:3:no:63:prop:3:item:c' on page 47 undefined on input line 23.
+
+
+LaTeX Warning: Hyper reference `fac:III:3:no:62:def:alpha' on page 47 undefined on input line 26.
+
+
+LaTeX Warning: Hyper reference `fac:III:2:no:56:def:TF' on page 47 undefined on input line 32.
+
+
+LaTeX Warning: Hyper reference `fac:III:2:no:56:def:TF' on page 47 undefined on input line 33.
+
+
+LaTeX Warning: Hyper reference `fac:III:2:no:59:def:beta' on page 47 undefined on input line 35.
+
+
+LaTeX Warning: Hyper reference `fac:III:2:no:60:theorem:2' on page 47 undefined on input line 37.
+
+
+LaTeX Warning: Hyper reference `fac:III:2:no:56:def:TF' on page 47 undefined on input line 39.
+
+
+LaTeX Warning: Hyper reference `fac:III:3:no:65:prop:5' on page 47 undefined on input line 40.
+
+
+LaTeX Warning: Hyper reference `fac:III:2:no:56:def:C-morphism' on page 47 undefined on input line 42.
+
+
+LaTeX Warning: Hyper reference `fac:III:2:no:56:def:TF' on page 47 undefined on input line 43.
+
+
+LaTeX Warning: Hyper reference `fac:III:2:no:58:prop:6' on page 47 undefined on input line 45.
+
+
+LaTeX Warning: Hyper reference `fac:III:2:no:59:prop:7' on page 47 undefined on input line 51.
+
+
+LaTeX Warning: Hyper reference `fac:III:3:no:65:prop:6' on page 47 undefined on input line 53.
+
+
+LaTeX Warning: Hyper reference `fac:III:2:no:56:def:TF' on page 47 undefined on input line 62.
+
+
+LaTeX Warning: Hyper reference `fac:III:3:no:65:prop:7' on page 47 undefined on input line 63.
+
+
+LaTeX Warning: Hyper reference `fac:III:3:no:63:prop:3' on page 47 undefined on input line 64.
+
+
+LaTeX Warning: Hyper reference `fac:III:3:no:64:cor' on page 47 undefined on input line 65.
+
+
+LaTeX Warning: Hyper reference `fac:III:3:no:64:cor' on page 47 undefined on input line 84.
+
+
+LaTeX Warning: Hyper reference `fac:III:3:no:65:prop:8' on page 47 undefined on input line 85.
+
+
+LaTeX Warning: Hyper reference `fac:III:3:no:62:prop:2' on page 47 undefined on input line 87.
+
+) (./components/064_III_3_66_coherent_sheaves_projective_varieties.tex
+
+LaTeX Warning: Hyper reference `fac:II:2:no:39' on page 47 undefined on input line 12.
+
+
+LaTeX Warning: Hyper reference `fac:III:3:no:65' on page 47 undefined on input line 15.
+
+
+LaTeX Warning: Hyper reference `fac:III:1:no:52' on page 47 undefined on input line 17.
+
+
+[47]
+
+LaTeX Warning: Hyper reference `fac:III:3:no:66:theorem:1' on page 48 undefined on input line 31.
+
+
+LaTeX Warning: Hyper reference `fac:III:2:no:54' on page 48 undefined on input line 43.
+
+
+LaTeX Warning: Hyper reference `fac:III:2:no:55:theorem:1' on page 48 undefined on input line 48.
+
+
+LaTeX Warning: Hyper reference `fac:III:3:no:65:prop:7' on page 48 undefined on input line 49.
+
+
+LaTeX Warning: Hyper reference `fac:III:3:no:66:formula:action' on page 48 undefined on input line 79.
+
+
+LaTeX Warning: Hyper reference `fac:II:2:no:41' on page 48 undefined on input line 81.
+
+) (./components/065_III_3_67_supplement.tex
+
+LaTeX Warning: Hyper reference `fac:III:2:no:56:def:TF' on page 48 undefined on input line 10.
+
+
+LaTeX Warning: Hyper reference `fac:III:3:no:65:prop:5' on page 48 undefined on input line 13.
+
+
+LaTeX Warning: Hyper reference `fac:III:2:no:56:def:C-morphism' on page 48 undefined on input line 15.
+
+
+LaTeX Warning: Hyper reference `fac:III:3:no:67:prop:9:item:i' on page 48 undefined on input line 33.
+
+
+LaTeX Warning: Hyper reference `fac:III:3:no:67:prop:9:item:ii' on page 48 undefined on input line 34.
+
+
+LaTeX Warning: Hyper reference `fac:III:3:no:67:prop:9:item:i' on page 48 undefined on input line 36.
+
+
+LaTeX Warning: Hyper reference `fac:III:3:no:67:prop:9:item:i' on page 48 undefined on input line 38.
+
+
+LaTeX Warning: Hyper reference `fac:III:3:no:67:prop:9:item:ii' on page 48 undefined on input line 41.
+
+
+LaTeX Warning: Hyper reference `fac:III:3:no:67:prop:9:item:ii' on page 48 undefined on input line 46.
+
+
+LaTeX Warning: Hyper reference `fac:III:3:no:67:proof:necessity:section-m' on page 48 undefined on input line 54.
+
+
+[48]
+
+LaTeX Warning: Hyper reference `fac:III:3:no:67:prop:9:item:i' on page 49 undefined on input line 57.
+
+
+LaTeX Warning: Hyper reference `fac:III:3:no:67:prop:9:item:i' on page 49 undefined on input line 65.
+
+
+LaTeX Warning: Hyper reference `fac:III:3:no:67:prop:9:item:ii' on page 49 undefined on input line 66.
+
+
+LaTeX Warning: Hyper reference `fac:III:3:no:67:prop:9:item:ii' on page 49 undefined on input line 72.
+
+
+LaTeX Warning: Hyper reference `fac:III:3:no:67:prop:9:item:i' on page 49 undefined on input line 79.
+
+
+LaTeX Warning: Hyper reference `fac:III:3:no:67:prop:9:item:i' on page 49 undefined on input line 83.
+
+
+LaTeX Warning: Hyper reference `fac:III:3:no:67:prop:9:item:ii' on page 49 undefined on input line 84.
+
+
+LaTeX Warning: Hyper reference `fac:III:3:no:64:prop:4' on page 49 undefined on input line 89.
+
+
+LaTeX Warning: Hyper reference `fac:III:3:no:67:prop:9' on page 49 undefined on input line 94.
+
+) (./components/066_III_4_68_Ext_functors.tex
+Underfull \hbox (badness 5787) in paragraph at lines 83--7
+[]\T1/cmr/m/n/10.95 (2) Con-di-tions (i) and (ii) may be ex-pressed as fol-lows: [][]the ho-mo-mor-phism
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 11.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `\new@ifnextchar' on input line 11.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `subscript' on input line 11.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `superscript' on input line 11.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 11.
+
+
+LaTeX Warning: Hyper reference `fac:III:2:no:56' on page 49 undefined on input line 15.
+
+
+LaTeX Warning: Hyper reference `fac:III:4:no:68:construction:Ext' on page 49 undefined on input line 28.
+
+
+LaTeX Warning: Hyper reference `fac:III:4:no:68:formula:resolution' on page 49 undefined on input line 55.
+
+
+[49]) (./components/067_III_4_69_interpretation_Hk_via_Ext.tex
+
+LaTeX Warning: Hyper reference `fac:III:3:no:61' on page 50 undefined on input line 16.
+
+
+LaTeX Warning: Hyper reference `fac:III:3:no:67:def:M-natural' on page 50 undefined on input line 44.
+
+
+LaTeX Warning: Hyper reference `fac:III:3:no:67' on page 50 undefined on input line 45.
+
+
+LaTeX Warning: Hyper reference `fac:III:2:no:56:def:TF' on page 50 undefined on input line 46.
+
+
+LaTeX Warning: Hyper reference `fac:III:3:no:62:def:alpha' on page 50 undefined on input line 49.
+
+
+LaTeX Warning: Hyper reference `fac:III:4:no:69:prop:1' on page 50 undefined on input line 91.
+
+
+LaTeX Warning: Hyper reference `fac:III:4:no:69:lemma:1' on page 50 undefined on input line 92.
+
+
+LaTeX Warning: Hyper reference `fac:III:3:no:61:formula:rho' on page 50 undefined on input line 110.
+
+
+LaTeX Warning: Hyper reference `fac:III:3:no:61' on page 50 undefined on input line 111.
+
+
+LaTeX Warning: Hyper reference `fac:III:4:no:69:cor:1' on page 50 undefined on input line 112.
+
+
+LaTeX Warning: Hyper reference `fac:III:4:no:69:cor:2' on page 50 undefined on input line 120.
+
+
+[50]
+
+LaTeX Warning: Hyper reference `fac:II:4:no:48' on page 51 undefined on input line 124.
+
+) (./components/068_III_4_70_definition_functors_Tq.tex
+
+LaTeX Warning: Hyper reference `fac:III:4:no:69' on page 51 undefined on input line 48.
+
+
+LaTeX Warning: Hyper reference `fac:III:4:no:69:def:Bq' on page 51 undefined on input line 49.
+
+
+LaTeX Warning: Hyper reference `fac:III:4:no:72' on page 51 undefined on input line 61.
+
+
+LaTeX Warning: Hyper reference `fac:III:4:no:69:map:alpha' on page 51 undefined on input line 85.
+
+) (./components/069_III_4_71_determination_Tr.tex
+
+LaTeX Warning: Hyper reference `fac:III:3:no:62' on page 51 undefined on input line 16.
+
+
+[51]
+
+LaTeX Warning: Hyper reference `fac:III:4:no:71:prop:2' on page 52 undefined on input line 61.
+
+
+LaTeX Warning: Hyper reference `fac:III:4:no:71:prop:2' on page 52 undefined on input line 72.
+
+
+LaTeX Warning: Hyper reference `fac:III:3:no:62' on page 52 undefined on input line 82.
+
+
+LaTeX Warning: Hyper reference `fac:III:4:no:71:formula:pairing' on page 52 undefined on input line 91.
+
+
+LaTeX Warning: Hyper reference `fac:III:4:no:71:prop:2' on page 52 undefined on input line 104.
+
+
+LaTeX Warning: Hyper reference `fac:III:4:no:71:diagram:nu' on page 52 undefined on input line 128.
+
+
+LaTeX Warning: Hyper reference `fac:III:4:no:68:properties' on page 52 undefined on input line 130.
+
+
+LaTeX Warning: Hyper reference `fac:III:4:no:70:formula:long-exact-B' on page 52 undefined on input line 139.
+
+
+LaTeX Warning: Hyper reference `fac:III:4:no:70:property:B-vanishing' on page 52 undefined on input line 141.
+
+
+LaTeX Warning: Hyper reference `fac:III:4:no:71:proof:free-case' on page 52 undefined on input line 150.
+
+
+[52]
+
+LaTeX Warning: Hyper reference `fac:III:4:no:71:prop:2' on page 53 undefined on input line 157.
+
+) (./components/070_III_4_72_determination_Tq.tex
+
+LaTeX Warning: Hyper reference `fac:III:4:no:72:thm:1' on page 53 undefined on input line 11.
+
+
+LaTeX Warning: Hyper reference `fac:III:4:no:71:prop:2' on page 53 undefined on input line 12.
+
+
+LaTeX Warning: Hyper reference `fac:III:4:no:71:prop:2' on page 53 undefined on input line 48.
+
+
+LaTeX Warning: Hyper reference `fac:III:3:no:62' on page 53 undefined on input line 54.
+
+
+LaTeX Warning: Hyper reference `fac:III:4:no:70' on page 53 undefined on input line 71.
+
+
+LaTeX Warning: Hyper reference `fac:III:4:no:72:property:i' on page 53 undefined on input line 122.
+
+
+LaTeX Warning: Hyper reference `fac:III:4:no:72:property:iii' on page 53 undefined on input line 122.
+
+
+LaTeX Warning: Hyper reference `fac:III:4:no:72:properties' on page 53 undefined on input line 127.
+
+
+LaTeX Warning: Hyper reference `fac:III:4:no:72:thm:1' on page 53 undefined on input line 132.
+
+
+LaTeX Warning: Hyper reference `fac:III:2:no:56:def:TF' on page 53 undefined on input line 138.
+
+
+[53]
+
+LaTeX Warning: Hyper reference `fac:III:2:no:56:def:TF' on page 54 undefined on input line 147.
+
+
+LaTeX Warning: Hyper reference `fac:III:4:no:72:cor:2' on page 54 undefined on input line 153.
+
+) (./components/071_III_5_73_relations_global_local_Ext.tex
+
+LaTeX Warning: Hyper reference `fac:III:2:no:57' on page 54 undefined on input line 16.
+
+
+LaTeX Warning: Hyper reference `fac:I:2:no:14:prop:5' on page 54 undefined on input line 46.
+
+
+[54]
+
+LaTeX Warning: Hyper reference `fac:III:5:no:73:proof:free-case' on page 55 undefined on input line 113.
+
+
+LaTeX Warning: Hyper reference `fac:III:5:no:73:prop:1:b' on page 55 undefined on input line 121.
+
+
+LaTeX Warning: Hyper reference `fac:III:5:no:73:proof:resolution-case' on page 55 undefined on input line 122.
+
+
+LaTeX Warning: Hyper reference `fac:III:5:no:73:prop:1:a' on page 55 undefined on input line 124.
+
+) (./components/072_III_5_74_vanishing_negative_twists.tex
+
+LaTeX Warning: Hyper reference `fac:III:2:no:60:theorem:2' on page 55 undefined on input line 25.
+
+
+LaTeX Warning: Hyper reference `fac:III:3:no:64:cor' on page 55 undefined on input line 28.
+
+
+LaTeX Warning: Hyper reference `fac:III:5:no:74:thm:1:a' on page 55 undefined on input line 31.
+
+
+LaTeX Warning: Hyper reference `fac:III:4:no:72:thm:1' on page 55 undefined on input line 39.
+
+
+LaTeX Warning: Hyper reference `fac:III:5:no:74:condition:T-in-C' on page 55 undefined on input line 41.
+
+
+LaTeX Warning: Hyper reference `fac:III:2:no:58:prop:5' on page 55 undefined on input line 50.
+
+
+LaTeX Warning: Hyper reference `fac:III:5:no:73:prop:1' on page 55 undefined on input line 52.
+
+
+LaTeX Warning: Hyper reference `fac:III:5:no:74:thm:2' on page 55 undefined on input line 58.
+
+
+LaTeX Warning: Hyper reference `fac:III:5:no:74:lemma:1:i' on page 55 undefined on input line 87.
+
+
+LaTeX Warning: Hyper reference `fac:III:5:no:74:lemma:1:ii' on page 55 undefined on input line 88.
+
+
+LaTeX Warning: Hyper reference `fac:III:5:no:74:lemma:1:ii' on page 55 undefined on input line 89.
+
+
+LaTeX Warning: Hyper reference `fac:III:5:no:74:lemma:1:i' on page 55 undefined on input line 90.
+
+
+LaTeX Warning: Hyper reference `fac:III:5:no:74:lemma:1:i' on page 55 undefined on input line 92.
+
+
+LaTeX Warning: Hyper reference `fac:III:5:no:74:lemma:1:ii' on page 55 undefined on input line 106.
+
+
+LaTeX Warning: Hyper reference `fac:III:5:no:74:lemma:1' on page 55 undefined on input line 110.
+
+
+LaTeX Warning: Hyper reference `fac:III:5:no:74:lemma:1' on page 55 undefined on input line 112.
+
+
+LaTeX Warning: Hyper reference `fac:III:5:no:74:thm:1' on page 55 undefined on input line 113.
+
+
+[55]) (./components/073_III_5_75_nonsingular_varieties.tex
+
+LaTeX Warning: Hyper reference `fac:III:5:no:75:thm:3' on page 56 undefined on input line 10.
+
+
+LaTeX Warning: Hyper reference `fac:III:5:no:74:thm:2' on page 56 undefined on input line 24.
+
+
+LaTeX Warning: Hyper reference `fac:III:5:no:75:thm:3:proof' on page 56 undefined on input line 75.
+
+) (./components/074_III_5_76_normal_varieties.tex
+
+LaTeX Warning: Hyper reference `fac:III:5:no:76:lemma:2' on page 56 undefined on input line 9.
+
+
+LaTeX Warning: Hyper reference `fac:III:5:no:76:formula:long-exact' on page 56 undefined on input line 35.
+
+
+LaTeX Warning: Hyper reference `fac:III:5:no:76:formula:long-exact' on page 56 undefined on input line 40.
+
+
+[56]
+
+LaTeX Warning: Hyper reference `fac:III:5:no:74:thm:2' on page 57 undefined on input line 63.
+
+
+LaTeX Warning: Hyper reference `fac:III:5:no:76:lemma:2' on page 57 undefined on input line 69.
+
+
+LaTeX Warning: Hyper reference `fac:III:5:no:76:lemma:2' on page 57 undefined on input line 84.
+
+
+LaTeX Warning: Hyper reference `fac:III:5:no:74:syzygy-bound' on page 57 undefined on input line 91.
+
+
+LaTeX Warning: Hyper reference `fac:III:5:no:76:thm:4:proof' on page 57 undefined on input line 102.
+
+) (./components/075_III_5_77_homological_characterization_first_kind.tex
+
+LaTeX Warning: Hyper reference `fac:III:5:no:74:lemma:1' on page 57 undefined on input line 13.
+
+
+LaTeX Warning: Hyper reference `fac:III:5:no:77:lemma:3' on page 57 undefined on input line 23.
+
+
+LaTeX Warning: Hyper reference `fac:III:4:no:72:thm:1' on page 57 undefined on input line 25.
+
+
+LaTeX Warning: Hyper reference `fac:III:5:no:77:prop:2' on page 57 undefined on input line 55.
+
+
+[57]
+
+LaTeX Warning: Hyper reference `fac:III:5:no:77:prop:3:i' on page 58 undefined on input line 69.
+
+
+LaTeX Warning: Hyper reference `fac:III:5:no:74:thm:2' on page 58 undefined on input line 73.
+
+
+LaTeX Warning: Hyper reference `fac:III:1:lemma:2' on page 58 undefined on input line 85.
+
+
+LaTeX Warning: Hyper reference `fac:III:5:no:77:cor:local' on page 58 undefined on input line 87.
+
+
+LaTeX Warning: Hyper reference `fac:III:3:no:65:prop:5' on page 58 undefined on input line 130.
+
+
+LaTeX Warning: Hyper reference `fac:III:3:no:65:prop:7' on page 58 undefined on input line 137.
+
+
+LaTeX Warning: Hyper reference `fac:III:5:no:74:thm:2' on page 58 undefined on input line 144.
+
+
+LaTeX Warning: Hyper reference `fac:III:5:no:77:prop:3' on page 58 undefined on input line 151.
+
+
+LaTeX Warning: Hyper reference `fac:III:5:no:77:prop:3' on page 58 undefined on input line 162.
+
+
+LaTeX Warning: Hyper reference `fac:III:5:no:75' on page 58 undefined on input line 164.
+
+
+LaTeX Warning: Hyper reference `fac:III:5:no:77:prop:4' on page 58 undefined on input line 165.
+
+) (./components/076_III_5_78_complete_intersections.tex
+
+LaTeX Warning: Hyper reference `fac:III:5:no:77:prop:3:ii' on page 58 undefined on input line 20.
+
+
+LaTeX Warning: Hyper reference `fac:III:4:no:72:thm:1' on page 58 undefined on input line 25.
+
+
+LaTeX Warning: Hyper reference `fac:III:5:no:75:formula:resolution' on page 58 undefined on input line 29.
+
+
+[58]
+
+LaTeX Warning: Hyper reference `fac:III:5:no:78:external-citation:Macaulay-theorem' on page 59 undefined on input line 65.
+
+
+LaTeX Warning: Hyper reference `fac:III:4:no:72:thm:1' on page 59 undefined on input line 74.
+
+) (./components/077_III_6_79_euler_poincare_characteristic.tex
+
+LaTeX Warning: Hyper reference `fac:III:3:no:66:theorem:1' on page 59 undefined on input line 21.
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 56--61
+[]\T1/cmr/m/n/10.95 Applying the in-duc-tion hy-poth-e-sis to each of these se-quences, we see that
+
+LaTeX Warning: Hyper reference `fac:III:6:no:79:lemma:1' on page 59 undefined on input line 64.
+
+
+[59]
+
+LaTeX Warning: Hyper reference `fac:II:3:thm:5:cor:2' on page 60 undefined on input line 79.
+
+
+LaTeX Warning: Hyper reference `fac:III:6:no:79:lemma:1' on page 60 undefined on input line 88.
+
+
+LaTeX Warning: Hyper reference `fac:III:6:no:79:prop:1' on page 60 undefined on input line 89.
+
+
+LaTeX Warning: Hyper reference `fac:III:6:no:79:prop:1' on page 60 undefined on input line 103.
+
+
+LaTeX Warning: Hyper reference `fac:III:6:no:79:prop:2' on page 60 undefined on input line 118.
+
+) (./components/078_III_6_80_characteristic_function_arithmetic_genus.tex
+
+LaTeX Warning: Hyper reference `fac:III:2:no:60:theorem:2' on page 60 undefined on input line 19.
+
+
+LaTeX Warning: Hyper reference `fac:III:6:no:79:prop:2' on page 60 undefined on input line 39.
+
+
+LaTeX Warning: Hyper reference `fac:III:3:no:62' on page 60 undefined on input line 43.
+
+
+LaTeX Warning: Hyper reference `fac:III:6:no:80:prop:3' on page 60 undefined on input line 47.
+
+
+LaTeX Warning: Hyper reference `fac:III:3:no:65' on page 60 undefined on input line 56.
+
+
+LaTeX Warning: Hyper reference `fac:III:6:no:80:prop:4' on page 60 undefined on input line 75.
+
+
+[60]
+
+LaTeX Warning: Hyper reference `fac:III:6:no:80:prop:5' on page 61 undefined on input line 92.
+
+) (./components/079_III_6_81_degree_characteristic_function.tex
+
+LaTeX Warning: Hyper reference `fac:I:2:no:12:prop:1' on page 61 undefined on input line 17.
+
+
+LaTeX Warning: Hyper reference `fac:III:6:no:81:primary-decomposition' on page 61 undefined on input line 60.
+
+
+LaTeX Warning: Hyper reference `fac:III:6:no:81:sequence:tensored' on page 61 undefined on input line 93.
+
+
+[61]
+
+LaTeX Warning: Hyper reference `fac:III:6:no:79:prop:1' on page 62 undefined on input line 108.
+
+
+LaTeX Warning: Hyper reference `fac:III:6:no:81:prop:6' on page 62 undefined on input line 131.
+
+
+LaTeX Warning: Hyper reference `fac:III:6:no:81:prop:6:proof' on page 62 undefined on input line 136.
+
+
+LaTeX Warning: Hyper reference `fac:III:6:no:80:prop:3' on page 62 undefined on input line 137.
+
+) (./components/080_paris_and_bibliography.tex
+[62])
+[63] (<local>/work/build_final_20261128_02/compiled/english/Serre_FAC_English_complete_reference_v2.aux)
+
+LaTeX Warning: There were undefined references.
+
+
+LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
+
+
+Package rerunfilecheck Warning: File `Serre_FAC_English_complete_reference_v2.out' has changed.
+(rerunfilecheck)                Rerun to get outlines right
+(rerunfilecheck)                or use package `bookmark'.
+
+ )
+(see the transcript file for additional information) <<local>/fonts/pk/ljfour/jknappen/ec/ecbx0800.600pk> <<local>/fonts/pk/ljfour/jknappen/ec/ecti0900.600pk> <<local>/fonts/pk/ljfour/jknappen/ec/ecrm0900.600pk> <<local>/fonts/pk/ljfour/jknappen/ec/ecrm0600.600pk> <<local>/fonts/pk/ljfour/jknappen/ec/ecrm0800.600pk> <<local>/fonts/pk/ljfour/jknappen/ec/ecbx1095.600pk> <<local>/fonts/pk/ljfour/jknappen/ec/eccc1440.600pk> <<local>/fonts/pk/ljfour/jknappen/ec/ecbx1440.600pk> <<local>/f
+onts/pk/ljfour/jknappen/ec/ecti1095.600pk> <<local>/fonts/pk/ljfour/jknappen/ec/ecrm1095.600pk> <<local>/fonts/pk/ljfour/jknappen/ec/eccc1095.600pk><<local>><<local>><<local>><<local>><<local>><<local>><<local>><<local>><<local>><<local>><<local>
+ive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr8.pfb><<local>><<local>><<local>><<local>><<local>><<local>><<local>>
+Output written on <local>/work/build_final_20261128_02/compiled/english/Serre_FAC_English_complete_reference_v2.pdf (63 pages, 685573 bytes).
+SyncTeX written on <local>/work/build_final_20261128_02/compiled/english/Serre_FAC_English_complete_reference_v2.synctex.gz.
+Transcript written on <local>/work/build_final_20261128_02/compiled/english/Serre_FAC_English_complete_reference_v2.log.

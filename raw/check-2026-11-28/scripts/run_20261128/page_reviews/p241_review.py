@@ -1,0 +1,9 @@
+import sys
+sys.path.insert(0,'FAC_CHECK/scripts/run_20261128')
+import reader as r
+p=next((r.ROOT/'sources/english/components').glob('046*'))
+r.change(dict(file=str(p.relative_to(r.ROOT)),layer='English',printed_page='241',line='Proposition 3 proof, first sentence',statement='FAC-II-4-48-P3',old='and $A$ is Noetherian',new='and $A$ is noetherian',evidence='corrects the earlier run: printed p.241 reads noethérien. The revised English standard prescribes lowercase noetherian. This is the same coordinate ring A under its identity; its ideals, ascending chains and finite generating maps are unchanged.',kind='terminology',confidence='high; second reading pending'))
+ids=list(range(959,1022))+list(range(2086,2094))+list(range(2707,2716))+[2988]
+r.review(dict(page=241,rows=ids,verdict='confirmed',reason='All rows and layers compared with all page bands plus 3x fraction, plain-F and alpha details. The plain italic F in the final coherence clause is visible; it denotes the same preceding sheaf by its identity stalks and global-section quotient A^p to Gamma(F), so corrected Gothic F is justified. Confirmed double primes on fractions/modules, tensor subscripts, ordinary arrows including the element map, exact displays, and alpha(m)(x)=1 tensor m. The historical running head is a running head, not an author-body heading. Finite-type wording names identical modules and finite generating maps. Revised noetherian capitalization applied explicitly.'))
+r.done(dict(page=241,findings='Confirmed the original plain-F font slip and its corrected sheaf identity, the localization lemma, associated-sheaf propositions and start of the canonical correspondence. Enlarged primes and tensor maps. Applied the revised lowercase noetherian term in English; all other earlier rows confirmed.',reviewed_rows=ids))
+r.render(242)

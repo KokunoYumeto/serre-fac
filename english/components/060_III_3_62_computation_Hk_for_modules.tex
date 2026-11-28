@@ -11,24 +11,18 @@ element of degree $0$. The system $(t_i^k.m)$ is a $0$-cocycle of
 $C_k(M)$, which we shall denote by $\alpha^k(m)$ and identify with its
 cohomology class. This gives a $K$-linear homomorphism
 \phantomsection\label{fac:III:3:no:62:def:alpha-k}
-\[
-\alpha^k:M_0\longrightarrow H^0_k(M).
-\]
+$\alpha^k:M_0\to H^0_k(M).$
 Since $\alpha^h=\rho^h_k\circ\alpha^k$ when $h\geq k$, passage to the
 limit gives a homomorphism
 \phantomsection\label{fac:III:3:no:62:def:alpha}
-\[
-\alpha:M_0\longrightarrow H^0(M).
-\]
+$\alpha:M_0\to H^0(M).$
 
 We introduce two further notations.
 
 \phantomsection\label{fac:III:3:no:62:def:generated-submodule}
-If $P_0,\ldots,P_h$ are elements of $S$, we denote by
-$(P_0,\ldots,P_h)M$ the submodule of $M$ consisting of the elements
-\[
-\sum_{i=0}^{i=h}P_i.m_i,\qquad m_i\in M.
-\]
+If $(P_0,\cdots,P_h)$ are elements of $S$, we denote by
+$(P_0,\cdots,P_h)M$ the submodule of $M$ consisting of the elements
+$\displaystyle\sum\nolimits_{i=0}^{i=h}P_i.m_i$, with $m_i\in M.$
 If the $P_i$ are homogeneous, this submodule is homogeneous.
 
 \phantomsection\label{fac:III:3:no:62:def:colon-submodule}
@@ -44,8 +38,8 @@ With these notations fixed, we have:
 $k$ be an integer $\geq0$. Suppose that, for every $i\in I$,}
 \phantomsection\label{fac:III:3:no:62:prop:1:hypothesis}
 \[
-(t_0^k,\ldots,t_{i-1}^k)M:t_i^k
-=(t_0^k,\ldots,t_{i-1}^k)M.
+(t_0^k,\cdots,t_{i-1}^k)M:t_i^k
+=(t_0^k,\cdots,t_{i-1}^k)M.
 \]
 \textit{Then:}
 
@@ -77,30 +71,27 @@ $n$ be any integer. Then:}
 \textit{(b) $H_k^q(S(n))=0$ for $0<q<r$.}
 
 \phantomsection\label{fac:III:3:no:62:prop:2:item:c}
-\textit{(c) $H_k^r(S(n))$ has as a basis over $K$ the cohomology
+\textit{(c) For $r\geq1$, $H_k^r(S(n))$ has as a basis over $K$ the cohomology
 classes of the monomials $t_0^{\alpha_0}\cdots t_r^{\alpha_r}$ such
 that $0\leq\alpha_i<k$ and
-$\sum_{i=0}^{i=r}\alpha_i=k(r+1)+n$.}
+$\displaystyle\sum\nolimits_{i=0}^{i=r}\alpha_i=k(r+1)+n$.}
 
 It is clear that the graded $S$-module $S(n)$ satisfies the hypotheses
 of \hyperref[fac:III:3:no:62:prop:1]{Proposition~1}; this proves
 \hyperref[fac:III:3:no:62:prop:2:item:a]{(a)}
 \hyperref[fac:III:3:no:62:prop:2:item:b]{and (b)}. On the other hand, for
-every graded $S$-module $M$,
+every graded $S$-module $M$ and $r\geq1$,
 \phantomsection\label{fac:III:3:no:62:formula:top-cohomology-quotient}
-\[
-H_k^r(M)=
-M_{k(r+1)}/(t_0^k,\ldots,t_r^k)M_{kr}.
-\]
+$H_k^r(M)=M_{k(r+1)}/(t_0^k,\cdots,t_r^k)M_{kr}.$
 Now the monomials
 \[
 t_0^{\alpha_0}\cdots t_r^{\alpha_r},\qquad
 \alpha_i\geq0,\qquad
-\sum_{i=0}^{i=r}\alpha_i=k(r+1)+n,
+\sum\nolimits_{i=0}^{i=r}\alpha_i=k(r+1)+n,
 \]
 form a basis of $S(n)_{k(r+1)}$, and those among them for which at
 least one $\alpha_i$ is $\geq k$ form a basis of
-$(t_0^k,\ldots,t_r^k)S(n)_{kr}$. This proves
+$(t_0^k,\cdots,t_r^k)S(n)_{kr}$. This proves
 \hyperref[fac:III:3:no:62:prop:2:item:c]{(c)}.
 
 It is convenient to write the exponents $\alpha_i$ in the form
@@ -110,48 +101,44 @@ $\alpha_i=k-\beta_i$. The conditions in
 \[
 0<\beta_i\leq k
 \qquad\text{and}\qquad
-\sum_{i=0}^{i=r}\beta_i=-n.
+\sum\nolimits_{i=0}^{i=r}\beta_i=-n.
 \]
+
 The second condition, together with $\beta_i>0$, implies
 $\beta_i\leq -n-r$. Hence, if $k\geq -n-r$, the condition
 $\beta_i\leq k$ follows from the preceding two. Thus:
 
 \phantomsection\label{fac:III:3:no:62:cor:1}
-\textsc{Corollary 1.} \textit{For $k\geq-n-r$, $H_k^r(S(n))$ has as
+\textsc{Corollary 1.} \textit{For $r\geq1$ and $k\geq-n-r$, $H_k^r(S(n))$ has as
 a basis the cohomology classes of the monomials}
-\[
-\frac{(t_0\cdots t_r)^k}
-{t_0^{\beta_0}\cdots t_r^{\beta_r}},
-\qquad \beta_i>0,\qquad
-\sum_{i=0}^{i=r}\beta_i=-n.
-\]
+$(t_0\cdots t_r)^k/t_0^{\beta_0}\cdots t_r^{\beta_r}$, with $\beta_i>0$ and $\displaystyle\sum\nolimits_{i=0}^{i=r}\beta_i=-n.$
 
 We also have:
 
 \phantomsection\label{fac:III:3:no:62:cor:2}
 \textsc{Corollary 2.} \textit{If $h\geq k\geq-n-r$, the homomorphism}
 \[
-\rho_k^h:H_k^q(S(n))\longrightarrow H_h^q(S(n))
+\rho_k^h:H_k^q(S(n))\to H_h^q(S(n))
 \]
 \textit{is bijective for every $q\geq0$.}
 
 For $q\neq r$, this follows from
 \hyperref[fac:III:3:no:62:prop:2:item:a]{assertions (a)}
 \hyperref[fac:III:3:no:62:prop:2:item:b]{and (b)} of
-\hyperref[fac:III:3:no:62:prop:2]{Proposition~2}. For $q=r$, it follows
+\hyperref[fac:III:3:no:62:prop:2]{Proposition~2}. For $q=r\geq1$, it follows
 from \hyperref[fac:III:3:no:62:cor:1]{Corollary~1}, since $\rho_k^h$
 sends
 \[
-\frac{(t_0\cdots t_r)^k}{t_0^{\beta_0}\cdots t_r^{\beta_r}}
+(t_0\cdots t_r)^k/t_0^{\beta_0}\cdots t_r^{\beta_r}
 \quad\text{to}\quad
-\frac{(t_0\cdots t_r)^h}{t_0^{\beta_0}\cdots t_r^{\beta_r}}.
+(t_0\cdots t_r)^h/t_0^{\beta_0}\cdots t_r^{\beta_r}.
 \]
 
 \phantomsection\label{fac:III:3:no:62:cor:3}
 \textsc{Corollary 3.} \textit{The homomorphism
 $\alpha:S_n\to H^0(S(n))$ is bijective if $r\geq1$ or if $n\geq0$.
-We have $H^q(S(n))=0$ for $0<q<r$, and $H^r(S(n))$ is a vector space
-of dimension $\binom{-n-1}{r}$ over $K$.}
+We have $H^q(S(n))=0$ for $0<q<r$, and, for $r\geq1$, $H^r(S(n))$ is a vector space
+of dimension $\dbinom{-n-1}{r}$ over $K$.}
 
 The assertion concerning $\alpha$ follows from
 \hyperref[fac:III:3:no:62:prop:2:item:a]{Proposition~2(a)} when
@@ -159,4 +146,4 @@ $r\geq1$; it is immediate when $r=0$ and $n\geq0$. The rest of the
 corollary follows at once from
 \hyperref[fac:III:3:no:62:cor:1]{Corollaries~1} and
 \hyperref[fac:III:3:no:62:cor:2]{2}, with the convention that the
-binomial coefficient $\binom{a}{r}$ is zero when $a<r$.
+binomial coefficient $\dbinom{a}{r}$ is zero when $a<r$.
