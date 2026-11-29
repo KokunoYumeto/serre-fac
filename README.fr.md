@@ -2,6 +2,9 @@
 
 [English](README.md)
 
+**À lire en ligne :** FAC ([français](https://kokunoyumeto.github.io/ega-fga-sga/fr/fac/), [anglais](https://kokunoyumeto.github.io/ega-fga-sga/en/fac/)). Sur le site, chaque énoncé et chaque paragraphe numéroté a sa propre adresse, les renvois sont des liens et le texte se cherche ; le site est construit à partir de ce dépôt.
+
+
 « FAC » de Serre, *Annals of Mathematics* (2) 61 (1955), p. 197–278 : les faisceaux cohérents sur les variétés
 algébriques et leur cohomologie. Cette édition donne l'article en LaTeX : le français tel qu'imprimé, le français
 corrigé et une traduction anglaise.
