@@ -2,6 +2,9 @@
 
 [Français](README.fr.md)
 
+**Read online:** FAC ([French](https://kokunoyumeto.github.io/ega-fga-sga/fr/fac/), [English](https://kokunoyumeto.github.io/ega-fga-sga/en/fac/)). On the website each statement and numbered paragraph has its own address, the references are links and the text can be searched; the site is built from this repository.
+
+
 Serre's "FAC", *Annals of Mathematics* (2) 61 (1955), pp. 197–278: coherent sheaves on algebraic varieties and their
 cohomology. This edition gives the paper in LaTeX: the French as printed, the corrected French and an English
 translation.
